@@ -1,34 +1,151 @@
 {
-  "generatedAt": "2026-11-28T22:49:30.487824+00:00",
+  "generatedAt": "2026-11-29T14:18:05.394634+00:00",
   "provider": "ESPN site API pública, integração não oficial",
   "calls": 12,
   "matchedGames": 8,
-  "withLineups": 0,
+  "withLineups": 3,
   "withInjuries": 0,
   "contexts": {
-    "espn-401875031": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401875031"
+    "espn-401884724": {
+      "lineups": {
+        "provider": "ESPN (integração pública não oficial)",
+        "confirmed": true,
+        "verifiedBy": "11 atletas marcados como starter para cada equipa no resumo do encontro, ≤2 horas antes",
+        "teams": [
+          {
+            "team": "SC Freiburg",
+            "startingXI": [
+              "Mio Backhaus",
+              "Philipp Lienhart",
+              "Matthias Ginter",
+              "Philipp Treu",
+              "Lukas Kübler",
+              "Yuito Suzuki",
+              "Yannick Engelhardt",
+              "Maximilian Eggestein",
+              "Igor Matanovic",
+              "Derry Scherhant",
+              "Niklas Beste"
+            ]
+          },
+          {
+            "team": "RB Leipzig",
+            "startingXI": [
+              "Maarten Vandevoordt",
+              "Willi Orbán",
+              "David Raum",
+              "Benjamin Henrichs",
+              "Maxime Estève",
+              "Neil El Aynaoui",
+              "Ezechiel Banzuzi",
+              "Antonio Nusa",
+              "Brajan Gruda",
+              "Christopher Nkunku",
+              "Rômulo"
+            ]
+          }
+        ]
+      },
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401884724"
     },
-    "espn-401879229": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401879229"
+    "espn-401934510": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401934510"
     },
-    "espn-401880128": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401880128"
+    "espn-401934486": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401934486"
     },
-    "espn-401885042": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885042"
+    "espn-401882794": {
+      "lineups": {
+        "provider": "ESPN (integração pública não oficial)",
+        "confirmed": true,
+        "verifiedBy": "11 atletas marcados como starter para cada equipa no resumo do encontro, ≤2 horas antes",
+        "teams": [
+          {
+            "team": "Deportivo",
+            "startingXI": [
+              "Leo Román",
+              "Miguel Loureiro",
+              "José María Giménez",
+              "Adrià Altimira",
+              "Yeremay Hernández",
+              "Lorenzo Amatucci",
+              "Marc Casadó",
+              "Giacomo Quagliata",
+              "David Mella",
+              "Pierre-Emerick Aubameyang",
+              "Bil Nsongo"
+            ]
+          },
+          {
+            "team": "Barcelona",
+            "startingXI": [
+              "Joan García",
+              "Eric García",
+              "Pau Cubarsí",
+              "João Cancelo",
+              "Gerard Martín",
+              "Dani Olmo",
+              "Pedri",
+              "Frenkie de Jong",
+              "Lamine Yamal",
+              "Raphinha",
+              "Anthony Gordon"
+            ]
+          }
+        ]
+      },
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401882794"
     },
-    "espn-401885040": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885040"
+    "espn-401882295": {
+      "lineups": {
+        "provider": "ESPN (integração pública não oficial)",
+        "confirmed": true,
+        "verifiedBy": "11 atletas marcados como starter para cada equipa no resumo do encontro, ≤2 horas antes",
+        "teams": [
+          {
+            "team": "Mallorca",
+            "startingXI": [
+              "Arnau Tenas",
+              "Antonio Raíllo",
+              "Arnau Puigmal",
+              "Aboubaka Soumahoro",
+              "Martin Valjent",
+              "Sergi Darder",
+              "Josep Cerdà",
+              "Álex Sala",
+              "Adrián Liso",
+              "Pablo Torre",
+              "Fuentes"
+            ]
+          },
+          {
+            "team": "Castellón",
+            "startingXI": [
+              "Romain Matthys",
+              "Alberto",
+              "Agustín Sienra",
+              "Iñigo Córdoba",
+              "Jeremy Mellot",
+              "Matías Orozco",
+              "Adam Jakobsen",
+              "Diego Hernández Barriuso",
+              "Juanjo",
+              "Álvaro Martín",
+              "Ousmane Camara"
+            ]
+          }
+        ]
+      },
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401882295"
     },
-    "espn-401885041": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885041"
+    "espn-401899521": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401899521"
     },
-    "espn-401934492": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401934492"
+    "espn-401876386": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401876386"
     },
-    "espn-401934513": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401934513"
+    "espn-401878753": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401878753"
     }
   },
   "note": "Só se confirma XI ao encontrar 11 titulares identificados para cada equipa no resumo, nas 2h antes do jogo. Sem registo não significa que não existam ausências."
