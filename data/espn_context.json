@@ -1,12 +1,51 @@
 {
-  "generatedAt": "2026-11-29T23:10:41.278601+00:00",
+  "generatedAt": "2026-11-30T16:58:49.429323+00:00",
   "provider": "ESPN site API pública, integração não oficial",
   "calls": 12,
   "matchedGames": 8,
-  "withLineups": 0,
+  "withLineups": 1,
   "withInjuries": 0,
   "contexts": {
     "espn-401875095": {
+      "lineups": {
+        "provider": "ESPN (integração pública não oficial)",
+        "confirmed": true,
+        "verifiedBy": "11 atletas marcados como starter para cada equipa no resumo do encontro, ≤2 horas antes",
+        "teams": [
+          {
+            "team": "Lecce",
+            "startingXI": [
+              "Amar Ahmed",
+              "Wladimiro Falcone",
+              "Joel Monteiro",
+              "Danilo Veiga",
+              "Kialonda Gaspar",
+              "Antonino Gallo",
+              "Lassana Coulibaly",
+              "Medon Berisha",
+              "Jamil Siebert",
+              "Oumar Ngom",
+              "Willem Geubbels"
+            ]
+          },
+          {
+            "team": "Atalanta",
+            "startingXI": [
+              "Marco Sportiello",
+              "Giorgio Scalvini",
+              "Davide Zappacosta",
+              "Raoul Bellanova",
+              "Thomas Kristensen",
+              "Eljif Elmas",
+              "Nicola Zalewski",
+              "Mario Pasalic",
+              "Charles De Ketelaere",
+              "Franck Kessié",
+              "Nikola Krstovic"
+            ]
+          }
+        ]
+      },
       "matchPage": "https://www.espn.com/soccer/match/_/gameId/401875095"
     },
     "espn-401899526": {
