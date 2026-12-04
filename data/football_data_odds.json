@@ -1,21 +1,13 @@
 {
-  "generatedAt": "2026-12-03T13:29:38.943462+00:00",
+  "generatedAt": "2026-12-04T09:12:22.676106+00:00",
   "source": "Football-Data.co.uk — free pre-match fixture CSV",
   "sourceUrl": "https://www.football-data.co.uk/fixtures.csv",
   "downloaded": true,
   "csvRows": 43,
   "unmatchedRows": 43,
-  "futureRows": 1,
-  "futureSupportedRows": 1,
-  "unmatchedFutureExamples": [
-    {
-      "division": "E0",
-      "date": "03/12/2026",
-      "time": "20:00",
-      "home": "Tottenham",
-      "away": "Fulham"
-    }
-  ],
+  "futureRows": 0,
+  "futureSupportedRows": 0,
+  "unmatchedFutureExamples": [],
   "matchedGames": 0,
   "matches": {},
   "matchEvidence": {},
