@@ -1,34 +1,151 @@
 {
-  "generatedAt": "2026-12-04T09:12:27.162822+00:00",
+  "generatedAt": "2026-12-04T19:45:04.922630+00:00",
   "provider": "ESPN site API pública, integração não oficial",
   "calls": 12,
   "matchedGames": 8,
-  "withLineups": 0,
+  "withLineups": 3,
   "withInjuries": 0,
   "contexts": {
-    "espn-401885031": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885031"
+    "espn-401880116": {
+      "lineups": {
+        "provider": "ESPN (integração pública não oficial)",
+        "confirmed": true,
+        "verifiedBy": "11 atletas marcados como starter para cada equipa no resumo do encontro, ≤2 horas antes",
+        "teams": [
+          {
+            "team": "Sheffield United",
+            "startingXI": [
+              "Michael Cooper",
+              "Liam Kitching",
+              "Japhet Tanganga",
+              "Harrison Burrows",
+              "Hamza Choudhury",
+              "Oliver Arblaster",
+              "Kalvin Phillips",
+              "Sam McCallum",
+              "Ben Brereton Díaz",
+              "Jordan Ayew",
+              "Patrick Bamford"
+            ]
+          },
+          {
+            "team": "West Ham United",
+            "startingXI": [
+              "Mads Hermansen",
+              "Morato",
+              "Konstantinos Mavropanos",
+              "Oliver Scarles",
+              "Arne Engels",
+              "Edvin Austbø",
+              "Tomás Soucek",
+              "Soungoutou Magassa",
+              "Joël Piroe",
+              "Pablo",
+              "Mohamadou Kanté"
+            ]
+          }
+        ]
+      },
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401880116"
     },
-    "espn-401885030": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885030"
+    "espn-401882786": {
+      "lineups": {
+        "provider": "ESPN (integração pública não oficial)",
+        "confirmed": true,
+        "verifiedBy": "11 atletas marcados como starter para cada equipa no resumo do encontro, ≤2 horas antes",
+        "teams": [
+          {
+            "team": "Alavés",
+            "startingXI": [
+              "Antonio Sivera",
+              "Nahuel Tenaglia",
+              "Ville Koski",
+              "Jonny",
+              "Abde Rebbach",
+              "Antonio Blanco",
+              "Denis Suárez",
+              "Pablo Ibáñez",
+              "Ángel Pérez",
+              "Lucas Boyé",
+              "Toni Martínez"
+            ]
+          },
+          {
+            "team": "Espanyol",
+            "startingXI": [
+              "Ángel Fortuño",
+              "Vanja Drkusic",
+              "Omar El Hilali",
+              "Clemens Riedel",
+              "Alejandro Santiago",
+              "Tyrhys Dolan",
+              "Edu Expósito",
+              "Javi Hernandez",
+              "Gabriel Moscardo",
+              "Pere Milla",
+              "Roberto Fernández"
+            ]
+          }
+        ]
+      },
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401882786"
     },
-    "espn-401876682": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401876682"
+    "espn-401885376": {
+      "lineups": {
+        "provider": "ESPN (integração pública não oficial)",
+        "confirmed": true,
+        "verifiedBy": "11 atletas marcados como starter para cada equipa no resumo do encontro, ≤2 horas antes",
+        "teams": [
+          {
+            "team": "Sporting CP",
+            "startingXI": [
+              "Kaique",
+              "Gonçalo Inácio",
+              "Eduardo Quaresma",
+              "Maxi Araújo",
+              "Iván Fresneda",
+              "Sergi Altimira",
+              "João Simões",
+              "Silas Andersen",
+              "Luis Suárez",
+              "Flávio Gonçalves",
+              "Luis Guilherme"
+            ]
+          },
+          {
+            "team": "Maritimo",
+            "startingXI": [
+              "Fran Vieites",
+              "Paulo Henrique",
+              "Gábor Szalai",
+              "Nilton",
+              "Igor Julião",
+              "Martín Tejón",
+              "Vladan Danilovic",
+              "Rodrigo Andrade",
+              "Adrián Butzke",
+              "Samuel Bamba",
+              "Tomas Tavares"
+            ]
+          }
+        ]
+      },
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885376"
     },
-    "espn-401876681": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401876681"
+    "espn-401885033": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885033"
     },
-    "espn-401876680": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401876680"
+    "espn-401885034": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885034"
     },
-    "espn-401876679": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401876679"
+    "espn-401885032": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885032"
     },
-    "espn-401876677": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401876677"
+    "espn-401879213": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401879213"
     },
-    "espn-401876676": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401876676"
+    "espn-401880124": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401880124"
     }
   },
   "note": "Só se confirma XI ao encontrar 11 titulares identificados para cada equipa no resumo, nas 2h antes do jogo. Sem registo não significa que não existam ausências."
