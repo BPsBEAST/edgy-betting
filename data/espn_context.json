@@ -1,151 +1,346 @@
 {
-  "generatedAt": "2026-12-04T19:45:04.922630+00:00",
+  "generatedAt": "2026-12-05T14:25:37.824142+00:00",
   "provider": "ESPN site API pública, integração não oficial",
   "calls": 12,
   "matchedGames": 8,
-  "withLineups": 3,
+  "withLineups": 8,
   "withInjuries": 0,
   "contexts": {
-    "espn-401880116": {
+    "espn-401884712": {
       "lineups": {
         "provider": "ESPN (integração pública não oficial)",
         "confirmed": true,
         "verifiedBy": "11 atletas marcados como starter para cada equipa no resumo do encontro, ≤2 horas antes",
         "teams": [
           {
-            "team": "Sheffield United",
+            "team": "1. FC Union Berlin",
             "startingXI": [
-              "Michael Cooper",
-              "Liam Kitching",
-              "Japhet Tanganga",
-              "Harrison Burrows",
-              "Hamza Choudhury",
-              "Oliver Arblaster",
-              "Kalvin Phillips",
-              "Sam McCallum",
-              "Ben Brereton Díaz",
-              "Jordan Ayew",
-              "Patrick Bamford"
+              "Frederik Ronnow",
+              "Leopold Querfeld",
+              "Tom Rothe",
+              "Zeno Van Den Bosch",
+              "András Schäfer",
+              "Michel Aebischer",
+              "Derrick Köhn",
+              "Janik Haberer",
+              "Emmanuel Latte Lath",
+              "Andrej Ilić",
+              "Jeong Woo-Yeong"
             ]
           },
           {
-            "team": "West Ham United",
+            "team": "Hamburg SV",
             "startingXI": [
-              "Mads Hermansen",
-              "Morato",
-              "Konstantinos Mavropanos",
-              "Oliver Scarles",
-              "Arne Engels",
-              "Edvin Austbø",
-              "Tomás Soucek",
-              "Soungoutou Magassa",
-              "Joël Piroe",
-              "Pablo",
-              "Mohamadou Kanté"
+              "Daniel Heuer Fernandes",
+              "Warmed Omari",
+              "Sebastiaan Bornauw",
+              "Mario Vuskovic",
+              "Martin Adeline",
+              "Fabio Vieira",
+              "Albert Grønbaek",
+              "David Møller Wolfe",
+              "Zakaria El Ouahdi",
+              "Alexander Røssing-Lelesiit",
+              "Patson Daka"
             ]
           }
         ]
       },
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401880116"
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401884712"
     },
-    "espn-401882786": {
+    "espn-401884716": {
       "lineups": {
         "provider": "ESPN (integração pública não oficial)",
         "confirmed": true,
         "verifiedBy": "11 atletas marcados como starter para cada equipa no resumo do encontro, ≤2 horas antes",
         "teams": [
           {
-            "team": "Alavés",
+            "team": "Bayer Leverkusen",
             "startingXI": [
-              "Antonio Sivera",
-              "Nahuel Tenaglia",
-              "Ville Koski",
-              "Jonny",
-              "Abde Rebbach",
-              "Antonio Blanco",
-              "Denis Suárez",
-              "Pablo Ibáñez",
-              "Ángel Pérez",
-              "Lucas Boyé",
-              "Toni Martínez"
+              "Mark Flekken",
+              "Miguel Gutiérrez",
+              "Malik Tillman",
+              "Ibrahim Maza",
+              "Jarell Quansah",
+              "Edmond Tapsoba",
+              "Aleix García",
+              "Christian Kofane",
+              "Afonso Moreira",
+              "Loïc Badé",
+              "Moussa Diaby"
             ]
           },
           {
-            "team": "Espanyol",
+            "team": "Borussia Mönchengladbach",
             "startingXI": [
-              "Ángel Fortuño",
-              "Vanja Drkusic",
-              "Omar El Hilali",
-              "Clemens Riedel",
-              "Alejandro Santiago",
-              "Tyrhys Dolan",
-              "Edu Expósito",
-              "Javi Hernandez",
-              "Gabriel Moscardo",
-              "Pere Milla",
-              "Roberto Fernández"
+              "Daniel Batz",
+              "Philipp Sander",
+              "Kevin Diks",
+              "Fabio Chiarodia",
+              "Jens Castrop",
+              "Florian Neuhaus",
+              "Franck Honorat",
+              "Wael Mohya",
+              "Joe Scally",
+              "Zento Uno",
+              "Shuto Machino"
             ]
           }
         ]
       },
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401882786"
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401884716"
     },
-    "espn-401885376": {
+    "espn-401884713": {
       "lineups": {
         "provider": "ESPN (integração pública não oficial)",
         "confirmed": true,
         "verifiedBy": "11 atletas marcados como starter para cada equipa no resumo do encontro, ≤2 horas antes",
         "teams": [
           {
-            "team": "Sporting CP",
+            "team": "FC Augsburg",
             "startingXI": [
-              "Kaique",
-              "Gonçalo Inácio",
-              "Eduardo Quaresma",
-              "Maxi Araújo",
-              "Iván Fresneda",
-              "Sergi Altimira",
-              "João Simões",
-              "Silas Andersen",
-              "Luis Suárez",
-              "Flávio Gonçalves",
-              "Luis Guilherme"
+              "Finn Dahmen",
+              "Yannik Keitel",
+              "Calvin Brackelmann",
+              "Juma Bah",
+              "Fabian Rieder",
+              "Robin Fellhauer",
+              "Hennes Behrens",
+              "Marius Wolf",
+              "Rodrigo Ribeiro",
+              "Alexis Claude-Maurice",
+              "Anton Kade"
             ]
           },
           {
-            "team": "Maritimo",
+            "team": "FC Cologne",
             "startingXI": [
-              "Fran Vieites",
-              "Paulo Henrique",
-              "Gábor Szalai",
-              "Nilton",
-              "Igor Julião",
-              "Martín Tejón",
-              "Vladan Danilovic",
-              "Rodrigo Andrade",
-              "Adrián Butzke",
-              "Samuel Bamba",
-              "Tomas Tavares"
+              "Marvin Schwäbe",
+              "Jahmai Simpson-Pusey",
+              "Borna Sosa",
+              "Sebastian Sebulonsen",
+              "Luka Lochoshvili",
+              "Mikey Moore",
+              "Jan Thielmann",
+              "Paul Okon-Engstler",
+              "Ísak Jóhannesson",
+              "Said El Mala",
+              "Marius Bulter"
             ]
           }
         ]
       },
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885376"
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401884713"
     },
-    "espn-401885033": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885033"
+    "espn-401884717": {
+      "lineups": {
+        "provider": "ESPN (integração pública não oficial)",
+        "confirmed": true,
+        "verifiedBy": "11 atletas marcados como starter para cada equipa no resumo do encontro, ≤2 horas antes",
+        "teams": [
+          {
+            "team": "RB Leipzig",
+            "startingXI": [
+              "Ørjan Nyland",
+              "Willi Orbán",
+              "Max Finkgrafe",
+              "Maxime Estève",
+              "Benjamin Henrichs",
+              "Nicolas Seiwald",
+              "Christopher Nkunku",
+              "Andrija Maksimovic",
+              "Tidiam Gomis",
+              "Rocco Reitz",
+              "Rômulo"
+            ]
+          },
+          {
+            "team": "Mainz",
+            "startingXI": [
+              "Robin Zentner",
+              "Stefan Posch",
+              "Danny da Costa",
+              "Fabio Gruber",
+              "Nadiem Amiri",
+              "Silvan Widmer",
+              "Kaishu Sano",
+              "Ransford-Yeboah Königsdörffer",
+              "Eric Martel",
+              "Anthony Caci",
+              "Phillip Tietz"
+            ]
+          }
+        ]
+      },
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401884717"
     },
-    "espn-401885034": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885034"
+    "espn-401884715": {
+      "lineups": {
+        "provider": "ESPN (integração pública não oficial)",
+        "confirmed": true,
+        "verifiedBy": "11 atletas marcados como starter para cada equipa no resumo do encontro, ≤2 horas antes",
+        "teams": [
+          {
+            "team": "SC Freiburg",
+            "startingXI": [
+              "Mio Backhaus",
+              "Philipp Lienhart",
+              "Matthias Ginter",
+              "Jordy Makengo",
+              "Philipp Treu",
+              "Yuito Suzuki",
+              "Yannick Engelhardt",
+              "Maximilian Eggestein",
+              "Igor Matanovic",
+              "Vincenzo Grifo",
+              "Cyriaque Irié"
+            ]
+          },
+          {
+            "team": "TSG Hoffenheim",
+            "startingXI": [
+              "Oliver Baumann",
+              "Koki Machida",
+              "Bernardo",
+              "Vladimír Coufal",
+              "Alexander Prass",
+              "Leon Avdullahu",
+              "Patrick Wimmer",
+              "Adam Daghim",
+              "Fisnik Asllani",
+              "Adam Hlozek",
+              "Andrej Kramaric"
+            ]
+          }
+        ]
+      },
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401884715"
     },
-    "espn-401885032": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885032"
+    "espn-401879216": {
+      "lineups": {
+        "provider": "ESPN (integração pública não oficial)",
+        "confirmed": true,
+        "verifiedBy": "11 atletas marcados como starter para cada equipa no resumo do encontro, ≤2 horas antes",
+        "teams": [
+          {
+            "team": "AFC Bournemouth",
+            "startingXI": [
+              "Djordje Petrovic",
+              "Adrien Truffert",
+              "Adam Smith",
+              "James Hill",
+              "António Silva",
+              "Rayan",
+              "Marcus Tavernier",
+              "Justin Kluivert",
+              "Alex Scott",
+              "Tyler Adams",
+              "Evanilson"
+            ]
+          },
+          {
+            "team": "Hull City",
+            "startingXI": [
+              "Konstantinos Tzolakis",
+              "John Egan",
+              "Brooke Norton-Cuffy",
+              "Ryan Giles",
+              "Semi Ajayi",
+              "Nobel Mendy",
+              "Sorba Thomas",
+              "Lucas Gourna-Douath",
+              "Regan Slater",
+              "Matt Crooks",
+              "Mohamed-Ali Cho"
+            ]
+          }
+        ]
+      },
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401879216"
     },
-    "espn-401879213": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401879213"
+    "espn-401879215": {
+      "lineups": {
+        "provider": "ESPN (integração pública não oficial)",
+        "confirmed": true,
+        "verifiedBy": "11 atletas marcados como starter para cada equipa no resumo do encontro, ≤2 horas antes",
+        "teams": [
+          {
+            "team": "Aston Villa",
+            "startingXI": [
+              "Zion Suzuki",
+              "Pau Torres",
+              "Victor Lindelöf",
+              "Ian Maatsen",
+              "Matty Cash",
+              "Emiliano Buendía",
+              "João Gomes",
+              "Taylor Harwood-Bellis",
+              "Nicolas Jackson",
+              "Johan Manzambi",
+              "John McGinn"
+            ]
+          },
+          {
+            "team": "Crystal Palace",
+            "startingXI": [
+              "Dean Henderson",
+              "Axel Disasi",
+              "Jaydee Canvot",
+              "Chris Richards",
+              "Daichi Kamada",
+              "Adam Wharton",
+              "Ben Chilwell",
+              "Óscar Mingueza",
+              "Jean-Philippe Mateta",
+              "Yéremy Pino",
+              "Darío Osorio"
+            ]
+          }
+        ]
+      },
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401879215"
     },
-    "espn-401880124": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401880124"
+    "espn-401879211": {
+      "lineups": {
+        "provider": "ESPN (integração pública não oficial)",
+        "confirmed": true,
+        "verifiedBy": "11 atletas marcados como starter para cada equipa no resumo do encontro, ≤2 horas antes",
+        "teams": [
+          {
+            "team": "Leeds United",
+            "startingXI": [
+              "James Trafford",
+              "James Justin",
+              "Nico Elvedi",
+              "Tarik Muharemovic",
+              "Gabriel Gudmundsson",
+              "Ethan Ampadu",
+              "Noah Okafor",
+              "Sean Longstaff",
+              "Jayden Bogle",
+              "Ao Tanaka",
+              "Dominic Calvert-Lewin"
+            ]
+          },
+          {
+            "team": "Ipswich Town",
+            "startingXI": [
+              "Christian Walton",
+              "Dara O'Shea",
+              "Issa Diop",
+              "Jacob Greaves",
+              "Florentino",
+              "Fatawu Issahaku",
+              "Julio Enciso",
+              "Sasa Lukic",
+              "Leif Davis",
+              "Abdoul Ouattara",
+              "Emersonn"
+            ]
+          }
+        ]
+      },
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401879211"
     }
   },
   "note": "Só se confirma XI ao encontrar 11 titulares identificados para cada equipa no resumo, nas 2h antes do jogo. Sem registo não significa que não existam ausências."

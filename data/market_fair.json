@@ -1,176 +1,20 @@
 {
-  "generatedAt": "2026-12-04T19:45:03.109074+00:00",
+  "generatedAt": "2026-12-05T14:25:36.011928+00:00",
   "provider": "TipsAudit (API pública gratuita, atribuição obrigatória)",
   "sourceUrl": "https://tipsaudit.com/api",
   "status": "Disponível",
-  "feedGeneratedAt": "2026-12-04T19:45:03+00:00",
-  "matchedGames": 90,
+  "feedGeneratedAt": "2026-12-05T14:25:36+00:00",
+  "matchedGames": 94,
   "matches": {
-    "espn-401882786": {
-      "provider": "TipsAudit",
-      "sourceUrl": "https://tipsaudit.com/match/21504/alaves-vs-espanyol-2026-12-04",
-      "fairProbability": {
-        "1X2_H": 0.5374,
-        "1X2_D": 0.272,
-        "1X2_A": 0.1905
-      },
-      "readAt": "2026-12-04T19:24:54+00:00",
-      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
-      "quote": null
-    },
-    "espn-401885376": {
-      "provider": "TipsAudit",
-      "sourceUrl": "https://tipsaudit.com/match/21505/sporting-cp-vs-maritimo-2026-12-04",
-      "fairProbability": {
-        "1X2_H": 0.876,
-        "1X2_D": 0.0854,
-        "1X2_A": 0.0385
-      },
-      "readAt": "2026-12-04T19:24:52+00:00",
-      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
-      "quote": null
-    },
-    "espn-401885033": {
-      "provider": "TipsAudit",
-      "sourceUrl": "https://tipsaudit.com/match/21770/1-fc-nurnberg-vs-vfl-bochum-2026-12-05",
-      "fairProbability": {
-        "1X2_H": 0.4486,
-        "1X2_D": 0.2597,
-        "1X2_A": 0.2917
-      },
-      "readAt": "2026-12-04T18:35:00+00:00",
-      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
-      "quote": null
-    },
-    "espn-401885034": {
-      "provider": "TipsAudit",
-      "sourceUrl": "https://tipsaudit.com/match/21771/1-fc-kaiserslautern-vs-spvgg-greuther-furth-2026-12-05",
-      "fairProbability": {
-        "1X2_H": 0.5059,
-        "1X2_D": 0.2487,
-        "1X2_A": 0.2454
-      },
-      "readAt": "2026-12-04T18:35:00+00:00",
-      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
-      "quote": null
-    },
-    "espn-401885032": {
-      "provider": "TipsAudit",
-      "sourceUrl": "https://tipsaudit.com/match/21772/karlsruher-sc-vs-holstein-kiel-2026-12-05",
-      "fairProbability": {
-        "1X2_H": 0.3559,
-        "1X2_D": 0.259,
-        "1X2_A": 0.3851
-      },
-      "readAt": "2026-12-04T18:35:00+00:00",
-      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
-      "quote": null
-    },
-    "espn-401880114": {
-      "provider": "TipsAudit",
-      "sourceUrl": "https://tipsaudit.com/match/21778/watford-vs-millwall-2026-12-05",
-      "fairProbability": {
-        "1X2_H": 0.3114,
-        "1X2_D": 0.2754,
-        "1X2_A": 0.4133
-      },
-      "readAt": "2026-12-04T19:25:00+00:00",
-      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
-      "quote": null
-    },
-    "espn-401879213": {
-      "provider": "TipsAudit",
-      "sourceUrl": "https://tipsaudit.com/match/21782/chelsea-vs-liverpool-2026-12-05",
-      "fairProbability": {
-        "1X2_H": 0.2763,
-        "1X2_D": 0.2484,
-        "1X2_A": 0.4753
-      },
-      "readAt": "2026-12-04T18:34:39+00:00",
-      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
-      "quote": null
-    },
-    "espn-401876678": {
-      "provider": "TipsAudit",
-      "sourceUrl": "https://tipsaudit.com/match/21794/dunkerque-vs-red-star-fc-93-2026-12-05",
-      "fairProbability": {
-        "1X2_H": 0.3408,
-        "1X2_D": 0.2715,
-        "1X2_A": 0.3878
-      },
-      "readAt": "2026-12-04T18:44:46+00:00",
-      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
-      "quote": null
-    },
-    "espn-401883096": {
-      "provider": "TipsAudit",
-      "sourceUrl": "https://tipsaudit.com/match/21797/real-sociedad-ii-vs-leganes-2026-12-05",
-      "fairProbability": {
-        "1X2_H": 0.4204,
-        "1X2_D": 0.2695,
-        "1X2_A": 0.3101
-      },
-      "readAt": "2026-12-04T18:35:05+00:00",
-      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
-      "quote": null
-    },
-    "espn-401874975": {
-      "provider": "TipsAudit",
-      "sourceUrl": "https://tipsaudit.com/match/21800/monza-vs-como-2026-12-05",
-      "fairProbability": {
-        "1X2_H": 0.1201,
-        "1X2_D": 0.2016,
-        "1X2_A": 0.6782
-      },
-      "readAt": "2026-12-04T19:24:59+00:00",
-      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
-      "quote": null
-    },
-    "espn-401899518": {
-      "provider": "TipsAudit",
-      "sourceUrl": "https://tipsaudit.com/match/21807/cesena-vs-carrarese-2026-12-05",
-      "fairProbability": {
-        "1X2_H": 0.3882,
-        "1X2_D": 0.3119,
-        "1X2_A": 0.2999
-      },
-      "readAt": "2026-12-04T19:25:01+00:00",
-      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
-      "quote": null
-    },
-    "espn-401899514": {
-      "provider": "TipsAudit",
-      "sourceUrl": "https://tipsaudit.com/match/21811/mantova-vs-ascoli-2026-12-05",
-      "fairProbability": {
-        "1X2_H": 0.5083,
-        "1X2_D": 0.2406,
-        "1X2_A": 0.2511
-      },
-      "readAt": "2026-12-04T19:25:01+00:00",
-      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
-      "quote": null
-    },
-    "espn-401899513": {
-      "provider": "TipsAudit",
-      "sourceUrl": "https://tipsaudit.com/match/21812/modena-vs-arezzo-2026-12-05",
-      "fairProbability": {
-        "1X2_H": 0.6973,
-        "1X2_D": 0.1891,
-        "1X2_A": 0.1136
-      },
-      "readAt": "2026-12-04T19:25:01+00:00",
-      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
-      "quote": null
-    },
     "espn-401884716": {
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/21823/bayer-leverkusen-vs-borussia-monchengladbach-2026-12-05",
       "fairProbability": {
-        "1X2_H": 0.7628,
-        "1X2_D": 0.1357,
-        "1X2_A": 0.1015
+        "1X2_H": 0.7199,
+        "1X2_D": 0.1582,
+        "1X2_A": 0.1219
       },
-      "readAt": "2026-12-04T19:24:55+00:00",
+      "readAt": "2026-12-05T13:44:52+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -178,11 +22,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/21826/union-berlin-vs-hamburger-sv-2026-12-05",
       "fairProbability": {
-        "1X2_H": 0.4012,
-        "1X2_D": 0.279,
-        "1X2_A": 0.3198
+        "1X2_H": 0.3929,
+        "1X2_D": 0.2814,
+        "1X2_A": 0.3258
       },
-      "readAt": "2026-12-04T19:24:55+00:00",
+      "readAt": "2026-12-05T13:44:52+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -190,11 +34,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/22306/aston-villa-vs-crystal-palace-2026-12-05",
       "fairProbability": {
-        "1X2_H": 0.5915,
-        "1X2_D": 0.2228,
-        "1X2_A": 0.1857
+        "1X2_H": 0.5854,
+        "1X2_D": 0.2325,
+        "1X2_A": 0.182
       },
-      "readAt": "2026-12-04T18:34:39+00:00",
+      "readAt": "2026-12-05T13:45:00+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -202,11 +46,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/22307/bournemouth-vs-hull-city-2026-12-05",
       "fairProbability": {
-        "1X2_H": 0.709,
-        "1X2_D": 0.1806,
-        "1X2_A": 0.1104
+        "1X2_H": 0.71,
+        "1X2_D": 0.1867,
+        "1X2_A": 0.1033
       },
-      "readAt": "2026-12-04T18:34:39+00:00",
+      "readAt": "2026-12-05T13:45:00+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -214,11 +58,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/21854/rayo-vallecano-vs-levante-2026-12-05",
       "fairProbability": {
-        "1X2_H": 0.5421,
-        "1X2_D": 0.2455,
-        "1X2_A": 0.2123
+        "1X2_H": 0.5423,
+        "1X2_D": 0.2477,
+        "1X2_A": 0.2101
       },
-      "readAt": "2026-12-04T19:24:54+00:00",
+      "readAt": "2026-12-05T13:45:01+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -226,11 +70,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/21855/sabadell-vs-eibar-2026-12-05",
       "fairProbability": {
-        "1X2_H": 0.3582,
-        "1X2_D": 0.3055,
-        "1X2_A": 0.3363
+        "1X2_H": 0.3486,
+        "1X2_D": 0.3128,
+        "1X2_A": 0.3386
       },
-      "readAt": "2026-12-04T18:35:05+00:00",
+      "readAt": "2026-12-05T13:45:04+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -238,11 +82,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/21880/frosinone-vs-inter-2026-12-05",
       "fairProbability": {
-        "1X2_H": 0.1818,
-        "1X2_D": 0.1705,
-        "1X2_A": 0.6476
+        "1X2_H": 0.1682,
+        "1X2_D": 0.1831,
+        "1X2_A": 0.6487
       },
-      "readAt": "2026-12-04T19:24:59+00:00",
+      "readAt": "2026-12-05T13:44:46+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -250,11 +94,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/21888/eintracht-frankfurt-vs-werder-bremen-2026-12-05",
       "fairProbability": {
-        "1X2_H": 0.4657,
-        "1X2_D": 0.2392,
-        "1X2_A": 0.2951
+        "1X2_H": 0.4701,
+        "1X2_D": 0.2364,
+        "1X2_A": 0.2936
       },
-      "readAt": "2026-12-04T19:24:55+00:00",
+      "readAt": "2026-12-05T13:44:52+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -262,11 +106,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/21890/villarreal-vs-real-sociedad-2026-12-05",
       "fairProbability": {
-        "1X2_H": 0.5108,
-        "1X2_D": 0.2226,
-        "1X2_A": 0.2666
+        "1X2_H": 0.475,
+        "1X2_D": 0.2348,
+        "1X2_A": 0.2902
       },
-      "readAt": "2026-12-04T19:24:54+00:00",
+      "readAt": "2026-12-05T13:45:01+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -274,11 +118,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/21894/santa-clara-vs-fc-porto-2026-12-05",
       "fairProbability": {
-        "1X2_H": 0.1111,
-        "1X2_D": 0.2127,
-        "1X2_A": 0.6762
+        "1X2_H": 0.1188,
+        "1X2_D": 0.2164,
+        "1X2_A": 0.6649
       },
-      "readAt": "2026-12-04T19:24:52+00:00",
+      "readAt": "2026-12-05T13:44:50+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -286,11 +130,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/21810/juve-stabia-vs-benevento-2026-12-05",
       "fairProbability": {
-        "1X2_H": 0.2715,
-        "1X2_D": 0.2867,
-        "1X2_A": 0.4418
+        "1X2_H": 0.2737,
+        "1X2_D": 0.2925,
+        "1X2_A": 0.4339
       },
-      "readAt": "2026-12-04T19:25:01+00:00",
+      "readAt": "2026-12-05T13:44:49+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -298,11 +142,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/21901/napoli-vs-lecce-2026-12-05",
       "fairProbability": {
-        "1X2_H": 0.7302,
-        "1X2_D": 0.1648,
-        "1X2_A": 0.105
+        "1X2_H": 0.7312,
+        "1X2_D": 0.1615,
+        "1X2_A": 0.1073
       },
-      "readAt": "2026-12-04T19:24:59+00:00",
+      "readAt": "2026-12-05T13:44:46+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -310,11 +154,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/21903/lens-vs-le-havre-2026-12-05",
       "fairProbability": {
-        "1X2_H": 0.7412,
-        "1X2_D": 0.1579,
-        "1X2_A": 0.1009
+        "1X2_H": 0.7363,
+        "1X2_D": 0.159,
+        "1X2_A": 0.1048
       },
-      "readAt": "2026-12-04T19:25:01+00:00",
+      "readAt": "2026-12-05T13:35:00+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -322,11 +166,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/21905/paris-fc-vs-le-mans-2026-12-05",
       "fairProbability": {
-        "1X2_H": 0.6698,
-        "1X2_D": 0.1943,
-        "1X2_A": 0.1359
+        "1X2_H": 0.6664,
+        "1X2_D": 0.1959,
+        "1X2_A": 0.1377
       },
-      "readAt": "2026-12-04T19:25:01+00:00",
+      "readAt": "2026-12-05T13:35:00+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -334,11 +178,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/21906/strasbourg-vs-lorient-2026-12-05",
       "fairProbability": {
-        "1X2_H": 0.4729,
-        "1X2_D": 0.2762,
-        "1X2_A": 0.251
+        "1X2_H": 0.4544,
+        "1X2_D": 0.2771,
+        "1X2_A": 0.2685
       },
-      "readAt": "2026-12-04T19:25:01+00:00",
+      "readAt": "2026-12-05T13:35:00+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -346,11 +190,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/21908/barcelona-vs-celta-vigo-2026-12-05",
       "fairProbability": {
-        "1X2_H": 0.8522,
-        "1X2_D": 0.0875,
-        "1X2_A": 0.0603
+        "1X2_H": 0.8314,
+        "1X2_D": 0.1089,
+        "1X2_A": 0.0597
       },
-      "readAt": "2026-12-04T19:24:54+00:00",
+      "readAt": "2026-12-05T13:45:01+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -358,11 +202,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/21911/tenerife-vs-eldense-2026-12-05",
       "fairProbability": {
-        "1X2_H": 0.4486,
-        "1X2_D": 0.3154,
-        "1X2_A": 0.236
+        "1X2_H": 0.4503,
+        "1X2_D": 0.3171,
+        "1X2_A": 0.2326
       },
-      "readAt": "2026-12-04T18:35:05+00:00",
+      "readAt": "2026-12-05T13:45:04+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -370,11 +214,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/22682/brentford-vs-manchester-city-2026-12-05",
       "fairProbability": {
-        "1X2_H": 0.2905,
-        "1X2_D": 0.2392,
-        "1X2_A": 0.4703
+        "1X2_H": 0.2757,
+        "1X2_D": 0.2455,
+        "1X2_A": 0.4788
       },
-      "readAt": "2026-12-04T18:34:39+00:00",
+      "readAt": "2026-12-05T13:45:00+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -382,11 +226,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/21912/sc-braga-vs-arouca-2026-12-05",
       "fairProbability": {
-        "1X2_H": 0.6158,
-        "1X2_D": 0.2307,
-        "1X2_A": 0.1535
+        "1X2_H": 0.643,
+        "1X2_D": 0.2199,
+        "1X2_A": 0.1371
       },
-      "readAt": "2026-12-04T19:24:52+00:00",
+      "readAt": "2026-12-05T13:44:50+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -398,7 +242,7 @@
         "1X2_D": 0.3058,
         "1X2_A": 0.2682
       },
-      "readAt": "2026-12-04T19:24:59+00:00",
+      "readAt": "2026-12-05T13:44:46+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -406,11 +250,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/22321/vfl-wolfsburg-vs-1-fc-magdeburg-2026-12-06",
       "fairProbability": {
-        "1X2_H": 0.5466,
-        "1X2_D": 0.2218,
-        "1X2_A": 0.2316
+        "1X2_H": 0.546,
+        "1X2_D": 0.2228,
+        "1X2_A": 0.2313
       },
-      "readAt": "2026-12-04T18:35:00+00:00",
+      "readAt": "2026-12-05T13:34:56+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -418,11 +262,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/22322/sv-darmstadt-98-vs-eintracht-braunschweig-2026-12-06",
       "fairProbability": {
-        "1X2_H": 0.3849,
-        "1X2_D": 0.264,
-        "1X2_A": 0.3511
+        "1X2_H": 0.3819,
+        "1X2_D": 0.2649,
+        "1X2_A": 0.3532
       },
-      "readAt": "2026-12-04T18:35:00+00:00",
+      "readAt": "2026-12-05T13:34:56+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -430,11 +274,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/22331/osasuna-vs-elche-2026-12-06",
       "fairProbability": {
-        "1X2_H": 0.4868,
-        "1X2_D": 0.2654,
+        "1X2_H": 0.4844,
+        "1X2_D": 0.2678,
         "1X2_A": 0.2478
       },
-      "readAt": "2026-12-04T19:24:54+00:00",
+      "readAt": "2026-12-05T13:45:01+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -442,11 +286,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/21806/avellino-vs-sudtirol-2026-12-06",
       "fairProbability": {
-        "1X2_H": 0.5327,
-        "1X2_D": 0.2631,
-        "1X2_A": 0.2042
+        "1X2_H": 0.5303,
+        "1X2_D": 0.2653,
+        "1X2_A": 0.2044
       },
-      "readAt": "2026-12-04T19:25:01+00:00",
+      "readAt": "2026-12-05T13:44:49+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -454,11 +298,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/21808/cremonese-vs-catanzaro-2026-12-06",
       "fairProbability": {
-        "1X2_H": 0.5583,
-        "1X2_D": 0.2481,
-        "1X2_A": 0.1936
+        "1X2_H": 0.5366,
+        "1X2_D": 0.2556,
+        "1X2_A": 0.2078
       },
-      "readAt": "2026-12-04T19:25:01+00:00",
+      "readAt": "2026-12-05T13:44:49+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -470,7 +314,7 @@
         "1X2_D": 0.2395,
         "1X2_A": 0.2779
       },
-      "readAt": "2026-12-04T19:24:59+00:00",
+      "readAt": "2026-12-05T13:44:46+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -478,11 +322,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/22685/everton-vs-fulham-2026-12-06",
       "fairProbability": {
-        "1X2_H": 0.4031,
-        "1X2_D": 0.2791,
-        "1X2_A": 0.3178
+        "1X2_H": 0.4083,
+        "1X2_D": 0.2783,
+        "1X2_A": 0.3135
       },
-      "readAt": "2026-12-04T18:34:39+00:00",
+      "readAt": "2026-12-05T13:45:00+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -490,11 +334,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/22350/fc-schalke-04-vs-borussia-dortmund-2026-12-06",
       "fairProbability": {
-        "1X2_H": 0.1773,
-        "1X2_D": 0.216,
-        "1X2_A": 0.6067
+        "1X2_H": 0.1837,
+        "1X2_D": 0.2174,
+        "1X2_A": 0.5989
       },
-      "readAt": "2026-12-04T19:24:55+00:00",
+      "readAt": "2026-12-05T13:44:52+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -502,11 +346,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/22353/castellon-vs-almeria-2026-12-06",
       "fairProbability": {
-        "1X2_H": 0.5545,
-        "1X2_D": 0.247,
-        "1X2_A": 0.1985
+        "1X2_H": 0.5587,
+        "1X2_D": 0.2425,
+        "1X2_A": 0.1988
       },
-      "readAt": "2026-12-04T18:35:05+00:00",
+      "readAt": "2026-12-05T13:45:04+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -514,11 +358,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/22354/athletic-club-vs-real-madrid-2026-12-06",
       "fairProbability": {
-        "1X2_H": 0.1746,
-        "1X2_D": 0.1949,
-        "1X2_A": 0.6305
+        "1X2_H": 0.1717,
+        "1X2_D": 0.1902,
+        "1X2_A": 0.6381
       },
-      "readAt": "2026-12-04T19:24:54+00:00",
+      "readAt": "2026-12-05T13:45:01+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -530,7 +374,7 @@
         "1X2_D": 0.299,
         "1X2_A": 0.3811
       },
-      "readAt": "2026-12-04T19:24:52+00:00",
+      "readAt": "2026-12-05T13:44:50+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -542,7 +386,7 @@
         "1X2_D": 0.286,
         "1X2_A": 0.2916
       },
-      "readAt": "2026-12-04T19:24:52+00:00",
+      "readAt": "2026-12-05T13:44:50+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -550,11 +394,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/21815/hellas-verona-vs-palermo-2026-12-06",
       "fairProbability": {
-        "1X2_H": 0.4346,
-        "1X2_D": 0.2726,
-        "1X2_A": 0.2928
+        "1X2_H": 0.4268,
+        "1X2_D": 0.2744,
+        "1X2_A": 0.2988
       },
-      "readAt": "2026-12-04T19:25:01+00:00",
+      "readAt": "2026-12-05T13:44:49+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -563,10 +407,10 @@
       "sourceUrl": "https://tipsaudit.com/match/22372/sv-elversberg-vs-vfb-stuttgart-2026-12-06",
       "fairProbability": {
         "1X2_H": 0.2684,
-        "1X2_D": 0.213,
-        "1X2_A": 0.5186
+        "1X2_D": 0.2108,
+        "1X2_A": 0.5208
       },
-      "readAt": "2026-12-04T19:24:55+00:00",
+      "readAt": "2026-12-05T13:44:52+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -574,11 +418,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/22687/tottenham-vs-arsenal-2026-12-06",
       "fairProbability": {
-        "1X2_H": 0.2365,
-        "1X2_D": 0.2741,
-        "1X2_A": 0.4894
+        "1X2_H": 0.2381,
+        "1X2_D": 0.2745,
+        "1X2_A": 0.4874
       },
-      "readAt": "2026-12-04T18:34:39+00:00",
+      "readAt": "2026-12-05T13:45:00+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -586,11 +430,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/22373/juventus-vs-udinese-2026-12-06",
       "fairProbability": {
-        "1X2_H": 0.6784,
-        "1X2_D": 0.1982,
-        "1X2_A": 0.1233
+        "1X2_H": 0.6782,
+        "1X2_D": 0.198,
+        "1X2_A": 0.1238
       },
-      "readAt": "2026-12-04T19:24:59+00:00",
+      "readAt": "2026-12-05T13:44:46+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -602,7 +446,7 @@
         "1X2_D": 0.2919,
         "1X2_A": 0.3057
       },
-      "readAt": "2026-12-04T18:35:05+00:00",
+      "readAt": "2026-12-05T13:45:04+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -610,11 +454,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/22381/getafe-vs-valencia-2026-12-06",
       "fairProbability": {
-        "1X2_H": 0.3742,
-        "1X2_D": 0.3321,
-        "1X2_A": 0.2937
+        "1X2_H": 0.3562,
+        "1X2_D": 0.3324,
+        "1X2_A": 0.3115
       },
-      "readAt": "2026-12-04T19:24:54+00:00",
+      "readAt": "2026-12-05T13:45:01+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -626,7 +470,7 @@
         "1X2_D": 0.283,
         "1X2_A": 0.2616
       },
-      "readAt": "2026-12-04T19:25:01+00:00",
+      "readAt": "2026-12-05T13:44:49+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -634,11 +478,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/22387/ac-milan-vs-parma-2026-12-06",
       "fairProbability": {
-        "1X2_H": 0.8151,
-        "1X2_D": 0.1238,
-        "1X2_A": 0.0611
+        "1X2_H": 0.8091,
+        "1X2_D": 0.1274,
+        "1X2_A": 0.0635
       },
-      "readAt": "2026-12-04T19:24:59+00:00",
+      "readAt": "2026-12-05T13:44:46+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -650,7 +494,7 @@
         "1X2_D": 0.2421,
         "1X2_A": 0.2734
       },
-      "readAt": "2026-12-04T19:25:01+00:00",
+      "readAt": "2026-12-05T13:35:00+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -658,11 +502,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/22390/atletico-madrid-vs-real-betis-2026-12-06",
       "fairProbability": {
-        "1X2_H": 0.6138,
-        "1X2_D": 0.2054,
-        "1X2_A": 0.1808
+        "1X2_H": 0.6147,
+        "1X2_D": 0.2042,
+        "1X2_A": 0.1811
       },
-      "readAt": "2026-12-04T19:24:54+00:00",
+      "readAt": "2026-12-05T13:45:01+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -674,7 +518,7 @@
         "1X2_D": 0.2887,
         "1X2_A": 0.2227
       },
-      "readAt": "2026-12-04T19:24:52+00:00",
+      "readAt": "2026-12-05T13:44:50+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -682,11 +526,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/22690/burgos-vs-cadiz-2026-12-07",
       "fairProbability": {
-        "1X2_H": 0.5392,
-        "1X2_D": 0.2587,
-        "1X2_A": 0.2021
+        "1X2_H": 0.5049,
+        "1X2_D": 0.27,
+        "1X2_A": 0.2252
       },
-      "readAt": "2026-12-04T18:35:05+00:00",
+      "readAt": "2026-12-05T13:45:04+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -694,11 +538,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/22696/venezia-vs-sassuolo-2026-12-07",
       "fairProbability": {
-        "1X2_H": 0.4446,
-        "1X2_D": 0.2703,
-        "1X2_A": 0.2851
+        "1X2_H": 0.4457,
+        "1X2_D": 0.2701,
+        "1X2_A": 0.2841
       },
-      "readAt": "2026-12-04T19:24:59+00:00",
+      "readAt": "2026-12-05T13:44:46+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -710,7 +554,7 @@
         "1X2_D": 0.2261,
         "1X2_A": 0.2183
       },
-      "readAt": "2026-12-04T18:35:05+00:00",
+      "readAt": "2026-12-05T13:45:04+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -722,7 +566,7 @@
         "1X2_D": 0.2306,
         "1X2_A": 0.1852
       },
-      "readAt": "2026-12-04T19:24:59+00:00",
+      "readAt": "2026-12-05T13:44:46+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -734,7 +578,7 @@
         "1X2_D": 0.1988,
         "1X2_A": 0.1219
       },
-      "readAt": "2026-12-04T19:24:54+00:00",
+      "readAt": "2026-12-05T13:45:01+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -742,11 +586,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/22705/alverca-vs-moreirense-2026-12-07",
       "fairProbability": {
-        "1X2_H": 0.5181,
-        "1X2_D": 0.269,
-        "1X2_A": 0.2129
+        "1X2_H": 0.515,
+        "1X2_D": 0.2696,
+        "1X2_A": 0.2153
       },
-      "readAt": "2026-12-04T19:24:52+00:00",
+      "readAt": "2026-12-05T13:44:50+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -758,7 +602,19 @@
         "1X2_D": 0.1005,
         "1X2_A": 0.0672
       },
-      "readAt": "2026-12-04T16:34:56+00:00",
+      "readAt": "2026-12-05T10:34:50+00:00",
+      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
+      "quote": null
+    },
+    "espn-401880110": {
+      "provider": "TipsAudit",
+      "sourceUrl": "https://tipsaudit.com/match/22828/millwall-vs-sheffield-utd-2026-12-08",
+      "fairProbability": {
+        "1X2_H": 0.3887,
+        "1X2_D": 0.2786,
+        "1X2_A": 0.3327
+      },
+      "readAt": "2026-12-05T13:44:46+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -766,11 +622,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/22837/barcelona-vs-manchester-city-2026-12-08",
       "fairProbability": {
-        "1X2_H": 0.5213,
-        "1X2_D": 0.2053,
-        "1X2_A": 0.2734
+        "1X2_H": 0.521,
+        "1X2_D": 0.205,
+        "1X2_A": 0.2739
       },
-      "readAt": "2026-12-04T16:34:56+00:00",
+      "readAt": "2026-12-05T10:34:50+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -778,11 +634,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/22839/manchester-united-vs-rb-leipzig-2026-12-08",
       "fairProbability": {
-        "1X2_H": 0.4965,
-        "1X2_D": 0.2183,
-        "1X2_A": 0.2851
+        "1X2_H": 0.4767,
+        "1X2_D": 0.2222,
+        "1X2_A": 0.301
       },
-      "readAt": "2026-12-04T16:34:56+00:00",
+      "readAt": "2026-12-05T10:34:50+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -790,11 +646,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/22942/slovan-bratislava-vs-shakhtar-donetsk-2026-12-09",
       "fairProbability": {
-        "1X2_H": 0.1805,
-        "1X2_D": 0.2194,
-        "1X2_A": 0.6001
+        "1X2_H": 0.18,
+        "1X2_D": 0.2197,
+        "1X2_A": 0.6003
       },
-      "readAt": "2026-12-04T16:34:56+00:00",
+      "readAt": "2026-12-05T10:34:50+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -806,7 +662,7 @@
         "1X2_D": 0.2482,
         "1X2_A": 0.3958
       },
-      "readAt": "2026-12-04T16:34:56+00:00",
+      "readAt": "2026-12-05T10:34:50+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -818,7 +674,7 @@
         "1X2_D": 0.2172,
         "1X2_A": 0.2146
       },
-      "readAt": "2026-12-04T16:34:56+00:00",
+      "readAt": "2026-12-05T10:34:50+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -830,7 +686,7 @@
         "1X2_D": 0.2428,
         "1X2_A": 0.3169
       },
-      "readAt": "2026-12-04T16:34:56+00:00",
+      "readAt": "2026-12-05T10:34:50+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -842,7 +698,7 @@
         "1X2_D": 0.2574,
         "1X2_A": 0.4063
       },
-      "readAt": "2026-12-04T16:34:56+00:00",
+      "readAt": "2026-12-05T10:34:50+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -854,7 +710,7 @@
         "1X2_D": 0.1911,
         "1X2_A": 0.1498
       },
-      "readAt": "2026-12-04T16:34:56+00:00",
+      "readAt": "2026-12-05T10:34:50+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -862,11 +718,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/22952/borussia-dortmund-vs-inter-2026-12-09",
       "fairProbability": {
-        "1X2_H": 0.3746,
-        "1X2_D": 0.2507,
-        "1X2_A": 0.3746
+        "1X2_H": 0.3777,
+        "1X2_D": 0.2446,
+        "1X2_A": 0.3777
       },
-      "readAt": "2026-12-04T16:34:56+00:00",
+      "readAt": "2026-12-05T10:34:50+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -878,7 +734,7 @@
         "1X2_D": 0.2232,
         "1X2_A": 0.4866
       },
-      "readAt": "2026-12-04T16:34:56+00:00",
+      "readAt": "2026-12-05T10:34:50+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -890,7 +746,7 @@
         "1X2_D": 0.2986,
         "1X2_A": 0.3829
       },
-      "readAt": "2026-12-04T16:34:59+00:00",
+      "readAt": "2026-12-05T10:34:52+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -902,7 +758,7 @@
         "1X2_D": 0.2523,
         "1X2_A": 0.4362
       },
-      "readAt": "2026-12-04T16:34:53+00:00",
+      "readAt": "2026-12-05T10:34:55+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -914,7 +770,7 @@
         "1X2_D": 0.2766,
         "1X2_A": 0.3272
       },
-      "readAt": "2026-12-04T16:34:53+00:00",
+      "readAt": "2026-12-05T10:34:55+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -922,11 +778,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/23118/riga-vs-atalanta-2026-12-10",
       "fairProbability": {
-        "1X2_H": 0.1814,
-        "1X2_D": 0.2156,
-        "1X2_A": 0.603
+        "1X2_H": 0.1868,
+        "1X2_D": 0.2221,
+        "1X2_A": 0.5911
       },
-      "readAt": "2026-12-04T16:34:59+00:00",
+      "readAt": "2026-12-05T10:34:52+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -938,7 +794,7 @@
         "1X2_D": 0.241,
         "1X2_A": 0.2187
       },
-      "readAt": "2026-12-04T16:34:59+00:00",
+      "readAt": "2026-12-05T10:34:52+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -946,11 +802,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/23120/getafe-vs-inter-club-descaldes-2026-12-10",
       "fairProbability": {
-        "1X2_H": 0.8387,
-        "1X2_D": 0.1096,
-        "1X2_A": 0.0517
+        "1X2_H": 0.8395,
+        "1X2_D": 0.1086,
+        "1X2_A": 0.0519
       },
-      "readAt": "2026-12-04T16:34:59+00:00",
+      "readAt": "2026-12-05T10:34:52+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -958,11 +814,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/23122/trabzonspor-vs-fk-jablonec-2026-12-10",
       "fairProbability": {
-        "1X2_H": 0.6229,
-        "1X2_D": 0.1921,
-        "1X2_A": 0.185
+        "1X2_H": 0.6185,
+        "1X2_D": 0.1978,
+        "1X2_A": 0.1837
       },
-      "readAt": "2026-12-04T16:34:59+00:00",
+      "readAt": "2026-12-05T10:34:52+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -970,11 +826,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/23123/lincoln-red-imps-fc-vs-fc-midtjylland-2026-12-10",
       "fairProbability": {
-        "1X2_H": 0.1233,
-        "1X2_D": 0.17,
-        "1X2_A": 0.7068
+        "1X2_H": 0.1278,
+        "1X2_D": 0.1764,
+        "1X2_A": 0.6958
       },
-      "readAt": "2026-12-04T16:34:59+00:00",
+      "readAt": "2026-12-05T10:34:52+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -986,7 +842,7 @@
         "1X2_D": 0.2655,
         "1X2_A": 0.3841
       },
-      "readAt": "2026-12-04T16:34:53+00:00",
+      "readAt": "2026-12-05T10:34:55+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -998,7 +854,7 @@
         "1X2_D": 0.2414,
         "1X2_A": 0.1905
       },
-      "readAt": "2026-12-04T16:34:53+00:00",
+      "readAt": "2026-12-05T10:34:55+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -1010,7 +866,7 @@
         "1X2_D": 0.2662,
         "1X2_A": 0.2929
       },
-      "readAt": "2026-12-04T16:34:53+00:00",
+      "readAt": "2026-12-05T10:34:55+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -1022,7 +878,7 @@
         "1X2_D": 0.1453,
         "1X2_A": 0.0496
       },
-      "readAt": "2026-12-04T16:34:53+00:00",
+      "readAt": "2026-12-05T10:34:55+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -1030,11 +886,11 @@
       "provider": "TipsAudit",
       "sourceUrl": "https://tipsaudit.com/match/23137/mjallby-aif-vs-pafos-2026-12-10",
       "fairProbability": {
-        "1X2_H": 0.3655,
-        "1X2_D": 0.2885,
-        "1X2_A": 0.346
+        "1X2_H": 0.3822,
+        "1X2_D": 0.2883,
+        "1X2_A": 0.3295
       },
-      "readAt": "2026-12-04T16:34:59+00:00",
+      "readAt": "2026-12-05T10:34:52+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -1046,7 +902,7 @@
         "1X2_D": 0.2782,
         "1X2_A": 0.3097
       },
-      "readAt": "2026-12-04T16:34:59+00:00",
+      "readAt": "2026-12-05T10:34:52+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -1058,7 +914,31 @@
         "1X2_D": 0.2143,
         "1X2_A": 0.1789
       },
-      "readAt": "2026-12-04T16:34:59+00:00",
+      "readAt": "2026-12-05T10:34:52+00:00",
+      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
+      "quote": null
+    },
+    "espn-401885025": {
+      "provider": "TipsAudit",
+      "sourceUrl": "https://tipsaudit.com/match/23355/arminia-bielefeld-vs-1-fc-kaiserslautern-2026-12-11",
+      "fairProbability": {
+        "1X2_H": 0.4918,
+        "1X2_D": 0.2616,
+        "1X2_A": 0.2466
+      },
+      "readAt": "2026-12-05T13:34:56+00:00",
+      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
+      "quote": null
+    },
+    "espn-401876668": {
+      "provider": "TipsAudit",
+      "sourceUrl": "https://tipsaudit.com/match/23359/nantes-vs-annecy-2026-12-11",
+      "fairProbability": {
+        "1X2_H": 0.6219,
+        "1X2_D": 0.2204,
+        "1X2_A": 0.1576
+      },
+      "readAt": "2026-12-05T13:34:50+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -1070,7 +950,7 @@
         "1X2_D": 0.2664,
         "1X2_A": 0.3028
       },
-      "readAt": "2026-12-04T19:24:55+00:00",
+      "readAt": "2026-12-05T13:44:52+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     },
@@ -1082,7 +962,175 @@
         "1X2_D": 0.2455,
         "1X2_A": 0.423
       },
-      "readAt": "2026-12-04T19:24:59+00:00",
+      "readAt": "2026-12-05T13:44:46+00:00",
+      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
+      "quote": null
+    },
+    "espn-401876666": {
+      "provider": "TipsAudit",
+      "sourceUrl": "https://tipsaudit.com/match/23653/red-star-fc-93-vs-grenoble-2026-12-12",
+      "fairProbability": {
+        "1X2_H": 0.6029,
+        "1X2_D": 0.2304,
+        "1X2_A": 0.1667
+      },
+      "readAt": "2026-12-05T13:34:50+00:00",
+      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
+      "quote": null
+    },
+    "espn-401874820": {
+      "provider": "TipsAudit",
+      "sourceUrl": "https://tipsaudit.com/match/23657/cagliari-vs-venezia-2026-12-12",
+      "fairProbability": {
+        "1X2_H": 0.3644,
+        "1X2_D": 0.2903,
+        "1X2_A": 0.3452
+      },
+      "readAt": "2026-12-05T13:44:46+00:00",
+      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
+      "quote": null
+    },
+    "espn-401884709": {
+      "provider": "TipsAudit",
+      "sourceUrl": "https://tipsaudit.com/match/23668/borussia-dortmund-vs-fc-augsburg-2026-12-12",
+      "fairProbability": {
+        "1X2_H": 0.6739,
+        "1X2_D": 0.1732,
+        "1X2_A": 0.1529
+      },
+      "readAt": "2026-12-05T13:44:52+00:00",
+      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
+      "quote": null
+    },
+    "espn-401884708": {
+      "provider": "TipsAudit",
+      "sourceUrl": "https://tipsaudit.com/match/23669/vfb-stuttgart-vs-union-berlin-2026-12-12",
+      "fairProbability": {
+        "1X2_H": 0.7304,
+        "1X2_D": 0.1493,
+        "1X2_A": 0.1203
+      },
+      "readAt": "2026-12-05T13:44:52+00:00",
+      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
+      "quote": null
+    },
+    "espn-401884701": {
+      "provider": "TipsAudit",
+      "sourceUrl": "https://tipsaudit.com/match/23671/sc-paderborn-07-vs-sv-elversberg-2026-12-12",
+      "fairProbability": {
+        "1X2_H": 0.4369,
+        "1X2_D": 0.2467,
+        "1X2_A": 0.3164
+      },
+      "readAt": "2026-12-05T13:44:52+00:00",
+      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
+      "quote": null
+    },
+    "espn-401879206": {
+      "provider": "TipsAudit",
+      "sourceUrl": "https://tipsaudit.com/match/23709/fulham-vs-brentford-2026-12-12",
+      "fairProbability": {
+        "1X2_H": 0.3729,
+        "1X2_D": 0.266,
+        "1X2_A": 0.3611
+      },
+      "readAt": "2026-12-05T13:45:00+00:00",
+      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
+      "quote": null
+    },
+    "espn-401876370": {
+      "provider": "TipsAudit",
+      "sourceUrl": "https://tipsaudit.com/match/23726/paris-saint-germain-vs-paris-fc-2026-12-12",
+      "fairProbability": {
+        "1X2_H": 0.6782,
+        "1X2_D": 0.1764,
+        "1X2_A": 0.1453
+      },
+      "readAt": "2026-12-05T13:35:00+00:00",
+      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
+      "quote": null
+    },
+    "espn-401874982": {
+      "provider": "TipsAudit",
+      "sourceUrl": "https://tipsaudit.com/match/23727/lecce-vs-sassuolo-2026-12-12",
+      "fairProbability": {
+        "1X2_H": 0.3599,
+        "1X2_D": 0.2639,
+        "1X2_A": 0.3762
+      },
+      "readAt": "2026-12-05T13:44:46+00:00",
+      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
+      "quote": null
+    },
+    "espn-401884705": {
+      "provider": "TipsAudit",
+      "sourceUrl": "https://tipsaudit.com/match/23744/borussia-monchengladbach-vs-eintracht-frankfurt-2026-12-12",
+      "fairProbability": {
+        "1X2_H": 0.3478,
+        "1X2_D": 0.2495,
+        "1X2_A": 0.4027
+      },
+      "readAt": "2026-12-05T13:44:52+00:00",
+      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
+      "quote": null
+    },
+    "espn-401878742": {
+      "provider": "TipsAudit",
+      "sourceUrl": "https://tipsaudit.com/match/23745/manchester-city-vs-chelsea-2026-12-12",
+      "fairProbability": {
+        "1X2_H": 0.65,
+        "1X2_D": 0.1885,
+        "1X2_A": 0.1616
+      },
+      "readAt": "2026-12-05T13:45:00+00:00",
+      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
+      "quote": null
+    },
+    "espn-401874821": {
+      "provider": "TipsAudit",
+      "sourceUrl": "https://tipsaudit.com/match/23755/como-vs-bologna-2026-12-12",
+      "fairProbability": {
+        "1X2_H": 0.6331,
+        "1X2_D": 0.2177,
+        "1X2_A": 0.1492
+      },
+      "readAt": "2026-12-05T13:44:46+00:00",
+      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
+      "quote": null
+    },
+    "espn-401876376": {
+      "provider": "TipsAudit",
+      "sourceUrl": "https://tipsaudit.com/match/23758/angers-vs-strasbourg-2026-12-12",
+      "fairProbability": {
+        "1X2_H": 0.2208,
+        "1X2_D": 0.2425,
+        "1X2_A": 0.5367
+      },
+      "readAt": "2026-12-05T13:35:00+00:00",
+      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
+      "quote": null
+    },
+    "espn-401876373": {
+      "provider": "TipsAudit",
+      "sourceUrl": "https://tipsaudit.com/match/23760/le-havre-vs-le-mans-2026-12-12",
+      "fairProbability": {
+        "1X2_H": 0.3604,
+        "1X2_D": 0.2691,
+        "1X2_A": 0.3706
+      },
+      "readAt": "2026-12-05T13:35:00+00:00",
+      "fairSource": "Mercado sharp sem margem (não é previsão independente)",
+      "quote": null
+    },
+    "espn-401876371": {
+      "provider": "TipsAudit",
+      "sourceUrl": "https://tipsaudit.com/match/23761/nice-vs-lens-2026-12-12",
+      "fairProbability": {
+        "1X2_H": 0.3976,
+        "1X2_D": 0.2673,
+        "1X2_A": 0.3352
+      },
+      "readAt": "2026-12-05T13:35:00+00:00",
       "fairSource": "Mercado sharp sem margem (não é previsão independente)",
       "quote": null
     }
