@@ -1,34 +1,190 @@
 {
-  "generatedAt": "2026-12-05T23:17:25.165038+00:00",
+  "generatedAt": "2026-12-06T14:27:57.585377+00:00",
   "provider": "ESPN site API pública, integração não oficial",
   "calls": 12,
   "matchedGames": 8,
-  "withLineups": 0,
+  "withLineups": 4,
   "withInjuries": 0,
   "contexts": {
-    "espn-401875017": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401875017"
+    "espn-401884711": {
+      "lineups": {
+        "provider": "ESPN (integração pública não oficial)",
+        "confirmed": true,
+        "verifiedBy": "11 atletas marcados como starter para cada equipa no resumo do encontro, ≤2 horas antes",
+        "teams": [
+          {
+            "team": "Schalke 04",
+            "startingXI": [
+              "Loris Karius",
+              "Hasan Kurucay",
+              "Nikola Katic",
+              "Vitalie Becker",
+              "Mert Can Ayhan",
+              "Kenan Karaman",
+              "Robin Gosens",
+              "Soufian El-Faouzi",
+              "Moussa Sylla",
+              "Adil Aouchiche",
+              "Dejan Ljubicic"
+            ]
+          },
+          {
+            "team": "Borussia Dortmund",
+            "startingXI": [
+              "Gregor Kobel",
+              "Nico Schlotterbeck",
+              "Ramy Bensebaini",
+              "Waldemar Anton",
+              "Felix Nmecha",
+              "Jobe Bellingham",
+              "Joey Veerman",
+              "Maximilian Beier",
+              "Kouakou Gadou",
+              "Serhou Guirassy",
+              "Fábio Silva"
+            ]
+          }
+        ]
+      },
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401884711"
     },
-    "espn-401880122": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401880122"
+    "espn-401933792": {
+      "lineups": {
+        "provider": "ESPN (integração pública não oficial)",
+        "confirmed": true,
+        "verifiedBy": "11 atletas marcados como starter para cada equipa no resumo do encontro, ≤2 horas antes",
+        "teams": [
+          {
+            "team": "AFC Fylde",
+            "startingXI": [
+              "George Pickford",
+              "Will Lancaster",
+              "Corey Whelan",
+              "Dylan Allen-Hadley",
+              "Adam Lewis",
+              "Aaron Drewe",
+              "Christopher Merrie",
+              "Greg Olley",
+              "Archie Lang",
+              "Luke McCormick",
+              "Cedric Main"
+            ]
+          },
+          {
+            "team": "Luton Town",
+            "startingXI": [
+              "Joshua Keeley",
+              "Joseph Johnson",
+              "Teden Mengi",
+              "Hakeem Odofin",
+              "Harrison Ashby",
+              "Jake Richards",
+              "Daniel Gore",
+              "Jamie Donley",
+              "Jordan Clark",
+              "Emilio Lawrence",
+              "Callum Marshall"
+            ]
+          }
+        ]
+      },
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401933792"
     },
-    "espn-401933795": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401933795"
+    "espn-401882785": {
+      "lineups": {
+        "provider": "ESPN (integração pública não oficial)",
+        "confirmed": true,
+        "verifiedBy": "11 atletas marcados como starter para cada equipa no resumo do encontro, ≤2 horas antes",
+        "teams": [
+          {
+            "team": "Athletic Club",
+            "startingXI": [
+              "Unai Simón",
+              "Hugo Rincón",
+              "Aymeric Laporte",
+              "Aitor Paredes",
+              "Yuri Berchiche",
+              "Oihan Sancet",
+              "Beñat Gerenabarrena",
+              "Nico Williams",
+              "Peio Canales",
+              "Álex Berenguer",
+              "Iñaki Williams"
+            ]
+          },
+          {
+            "team": "Real Madrid",
+            "startingXI": [
+              "Thibaut Courtois",
+              "Marc Cucurella",
+              "Federico Valverde",
+              "Dean Huijsen",
+              "Antonio Rüdiger",
+              "Arda Güler",
+              "Yan Diomande",
+              "Jude Bellingham",
+              "Aurélien Tchouaméni",
+              "Eduardo Camavinga",
+              "Vinícius Júnior"
+            ]
+          }
+        ]
+      },
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401882785"
     },
-    "espn-401885037": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885037"
+    "espn-401883099": {
+      "lineups": {
+        "provider": "ESPN (integração pública não oficial)",
+        "confirmed": true,
+        "verifiedBy": "11 atletas marcados como starter para cada equipa no resumo do encontro, ≤2 horas antes",
+        "teams": [
+          {
+            "team": "Castellón",
+            "startingXI": [
+              "Romain Matthys",
+              "Agustín Sienra",
+              "Alberto",
+              "Iñigo Córdoba",
+              "Jeremy Mellot",
+              "Diego Hernández Barriuso",
+              "Matías Orozco",
+              "Adam Jakobsen",
+              "Juanjo",
+              "Ousmane Camara",
+              "Israel Suero"
+            ]
+          },
+          {
+            "team": "Almería",
+            "startingXI": [
+              "Andrés Fernández",
+              "Federico Bonini",
+              "Chumi",
+              "Leonardo Lelo",
+              "Marcos Luna Marcos Ruiz",
+              "Sergio Arribas",
+              "Stefan Dzodic",
+              "Mikel Vesga",
+              "Miguel de la Fuente",
+              "Brian Cipenga",
+              "Quim Junyent"
+            ]
+          }
+        ]
+      },
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401883099"
     },
-    "espn-401885035": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885035"
+    "espn-401933794": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401933794"
     },
-    "espn-401885038": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885038"
+    "espn-401885383": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885383"
     },
-    "espn-401882781": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401882781"
+    "espn-401885378": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885378"
     },
-    "espn-401883302": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401883302"
+    "espn-401899516": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401899516"
     }
   },
   "note": "Só se confirma XI ao encontrar 11 titulares identificados para cada equipa no resumo, nas 2h antes do jogo. Sem registo não significa que não existam ausências."
