@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T23:17:26.660141+00:00",
+  "generatedAt": "2026-12-06T04:02:52.809213+00:00",
   "sources": {
     "weather": "Open-Meteo (requires verified venue city)",
     "lineups": "API-Football optional",
@@ -12,15 +12,15 @@
   },
   "hasApiFootballKey": true,
   "apiCalls": 0,
-  "matchedGames": 19,
+  "matchedGames": 23,
   "contexts": {
     "espn-401875017": {
       "weather": {
         "city": "Genova",
         "countryCode": "IT",
-        "temperatureC": 8.0,
+        "temperatureC": 8.2,
         "precipitationMm": 0.0,
-        "gustKmh": 14.4,
+        "gustKmh": 13.7,
         "alert": false,
         "risk": null,
         "forecastHourUtc": "2026-12-06T11:00Z",
@@ -32,9 +32,9 @@
       "weather": {
         "city": "Burnley",
         "countryCode": "GB",
-        "temperatureC": 8.2,
+        "temperatureC": 8.5,
         "precipitationMm": 0.0,
-        "gustKmh": 19.1,
+        "gustKmh": 21.2,
         "alert": false,
         "risk": null,
         "forecastHourUtc": "2026-12-06T12:00Z",
@@ -46,9 +46,9 @@
       "weather": {
         "city": "Salisbury",
         "countryCode": "GB",
-        "temperatureC": 9.5,
+        "temperatureC": 9.1,
         "precipitationMm": 0.0,
-        "gustKmh": 14.0,
+        "gustKmh": 16.2,
         "alert": false,
         "risk": null,
         "forecastHourUtc": "2026-12-06T12:00Z",
@@ -60,9 +60,9 @@
       "weather": {
         "city": "Darmstadt",
         "countryCode": "DE",
-        "temperatureC": -0.4,
+        "temperatureC": -0.5,
         "precipitationMm": 0.0,
-        "gustKmh": 13.7,
+        "gustKmh": 12.6,
         "alert": false,
         "risk": null,
         "forecastHourUtc": "2026-12-06T12:00Z",
@@ -88,9 +88,9 @@
       "weather": {
         "city": "Pamplona",
         "countryCode": "ES",
-        "temperatureC": 11.1,
+        "temperatureC": 11.0,
         "precipitationMm": 0.0,
-        "gustKmh": 9.4,
+        "gustKmh": 9.0,
         "alert": false,
         "risk": null,
         "forecastHourUtc": "2026-12-06T13:00Z",
@@ -104,7 +104,7 @@
         "countryCode": "ES",
         "temperatureC": 15.3,
         "precipitationMm": 0.0,
-        "gustKmh": 9.0,
+        "gustKmh": 10.8,
         "alert": false,
         "risk": null,
         "forecastHourUtc": "2026-12-06T13:00Z",
@@ -118,7 +118,7 @@
         "countryCode": "GB",
         "temperatureC": 10.5,
         "precipitationMm": 0.0,
-        "gustKmh": 14.4,
+        "gustKmh": 11.9,
         "alert": false,
         "risk": null,
         "forecastHourUtc": "2026-12-06T14:00Z",
@@ -130,9 +130,23 @@
       "weather": {
         "city": "Roma",
         "countryCode": "IT",
-        "temperatureC": 8.3,
+        "temperatureC": 8.0,
         "precipitationMm": 0.0,
-        "gustKmh": 4.0,
+        "gustKmh": 4.3,
+        "alert": false,
+        "risk": null,
+        "forecastHourUtc": "2026-12-06T14:00Z",
+        "provider": "Open-Meteo",
+        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
+      }
+    },
+    "espn-401899517": {
+      "weather": {
+        "city": "Cremona",
+        "countryCode": "IT",
+        "temperatureC": 6.9,
+        "precipitationMm": 0.0,
+        "gustKmh": 7.6,
         "alert": false,
         "risk": null,
         "forecastHourUtc": "2026-12-06T14:00Z",
@@ -144,11 +158,11 @@
       "weather": {
         "city": "Avellino",
         "countryCode": "IT",
-        "temperatureC": 8.8,
+        "temperatureC": 8.9,
         "precipitationMm": 0.0,
-        "gustKmh": 49.7,
-        "alert": false,
-        "risk": null,
+        "gustKmh": 50.4,
+        "alert": true,
+        "risk": "Chuva intensa ou rajadas fortes previstas na zona urbana",
         "forecastHourUtc": "2026-12-06T14:00Z",
         "provider": "Open-Meteo",
         "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
@@ -158,9 +172,9 @@
       "weather": {
         "city": "Paris",
         "countryCode": "FR",
-        "temperatureC": 4.8,
+        "temperatureC": 4.6,
         "precipitationMm": 0.0,
-        "gustKmh": 15.8,
+        "gustKmh": 16.2,
         "alert": false,
         "risk": null,
         "forecastHourUtc": "2026-12-06T14:00Z",
@@ -172,9 +186,9 @@
       "weather": {
         "city": "Gelsenkirchen",
         "countryCode": "DE",
-        "temperatureC": 3.9,
+        "temperatureC": 3.7,
         "precipitationMm": 0.0,
-        "gustKmh": 15.8,
+        "gustKmh": 18.7,
         "alert": false,
         "risk": null,
         "forecastHourUtc": "2026-12-06T14:00Z",
@@ -186,9 +200,9 @@
       "weather": {
         "city": "Preston",
         "countryCode": "GB",
-        "temperatureC": 9.7,
+        "temperatureC": 10.1,
         "precipitationMm": 0.0,
-        "gustKmh": 26.3,
+        "gustKmh": 24.5,
         "alert": false,
         "risk": null,
         "forecastHourUtc": "2026-12-06T14:00Z",
@@ -276,6 +290,48 @@
         "alert": false,
         "risk": null,
         "forecastHourUtc": "2026-12-12T18:00Z",
+        "provider": "Open-Meteo",
+        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
+      }
+    },
+    "espn-401875007": {
+      "weather": {
+        "city": "Roma",
+        "countryCode": "IT",
+        "temperatureC": 4.9,
+        "precipitationMm": 0.0,
+        "gustKmh": 12.2,
+        "alert": false,
+        "risk": null,
+        "forecastHourUtc": "2026-12-13T11:00Z",
+        "provider": "Open-Meteo",
+        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
+      }
+    },
+    "espn-401899497": {
+      "weather": {
+        "city": "Cremona",
+        "countryCode": "IT",
+        "temperatureC": 3.1,
+        "precipitationMm": 0.0,
+        "gustKmh": 11.5,
+        "alert": false,
+        "risk": null,
+        "forecastHourUtc": "2026-12-13T14:00Z",
+        "provider": "Open-Meteo",
+        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
+      }
+    },
+    "espn-401899499": {
+      "weather": {
+        "city": "Avellino",
+        "countryCode": "IT",
+        "temperatureC": 2.0,
+        "precipitationMm": 0.0,
+        "gustKmh": 58.3,
+        "alert": true,
+        "risk": "Chuva intensa ou rajadas fortes previstas na zona urbana",
+        "forecastHourUtc": "2026-12-13T16:00Z",
         "provider": "Open-Meteo",
         "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
       }
