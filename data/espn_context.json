@@ -1,112 +1,34 @@
 {
-  "generatedAt": "2026-12-07T17:03:45.839065+00:00",
+  "generatedAt": "2026-12-08T22:26:30.216852+00:00",
   "provider": "ESPN site API pública, integração não oficial",
   "calls": 12,
   "matchedGames": 8,
-  "withLineups": 2,
+  "withLineups": 0,
   "withInjuries": 0,
   "contexts": {
-    "espn-401875011": {
-      "lineups": {
-        "provider": "ESPN (integração pública não oficial)",
-        "confirmed": true,
-        "verifiedBy": "11 atletas marcados como starter para cada equipa no resumo do encontro, ≤2 horas antes",
-        "teams": [
-          {
-            "team": "Venezia",
-            "startingXI": [
-              "Filip Stankovic",
-              "Redouane Halhal",
-              "Matías Moreno",
-              "Juan Jesus",
-              "Antoine Hainaut",
-              "Enrique Perez",
-              "Ridgeciano Haps",
-              "Simon Sohm",
-              "Gianluca Busio",
-              "John Yeboah",
-              "Akor Adams"
-            ]
-          },
-          {
-            "team": "Sassuolo",
-            "startingXI": [
-              "Arijanet Muric",
-              "Sebastian Walukiewicz",
-              "Josh Doig",
-              "Jay Idzes",
-              "Duje Caleta-Car",
-              "Kristian Thorstvedt",
-              "Darryl Bakola",
-              "Nemanja Matic",
-              "Domenico Berardi",
-              "Armand Laurienté",
-              "Kieron Bowie"
-            ]
-          }
-        ]
-      },
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401875011"
+    "espn-401915283": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401915283"
     },
-    "espn-401883098": {
-      "lineups": {
-        "provider": "ESPN (integração pública não oficial)",
-        "confirmed": true,
-        "verifiedBy": "11 atletas marcados como starter para cada equipa no resumo do encontro, ≤2 horas antes",
-        "teams": [
-          {
-            "team": "Córdoba",
-            "startingXI": [
-              "Iker Álvarez",
-              "Carlos Albarrán",
-              "Rubén González",
-              "Daniel Budesca",
-              "Juan Gutiérrez",
-              "Adnane Ghailan",
-              "Isma Ruiz",
-              "Eder García",
-              "Diego Bri",
-              "Percan",
-              "Cristian Carracedo"
-            ]
-          },
-          {
-            "team": "Las Palmas",
-            "startingXI": [
-              "Caro",
-              "Adrián Rodríguez Del Rosario",
-              "Juanma Herzog",
-              "Valentín Pezzolesi",
-              "Álex Suárez",
-              "Iván Jaime",
-              "Elias Romero",
-              "Kirian Rodríguez",
-              "Enzo Loiodice",
-              "Manu Fuster",
-              "Jesé"
-            ]
-          }
-        ]
-      },
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401883098"
+    "espn-401915282": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401915282"
     },
-    "espn-401933801": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401933801"
+    "espn-401899503": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401899503"
     },
-    "espn-401875107": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401875107"
+    "espn-401899509": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401899509"
     },
-    "espn-401876675": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401876675"
+    "espn-401899505": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401899505"
     },
-    "espn-401882778": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401882778"
+    "espn-401899504": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401899504"
     },
-    "espn-401885384": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885384"
+    "espn-401899501": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401899501"
     },
-    "espn-401899507": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401899507"
+    "espn-401882849": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401882849"
     }
   },
   "note": "Só se confirma XI ao encontrar 11 titulares identificados para cada equipa no resumo, nas 2h antes do jogo. Sem registo não significa que não existam ausências."

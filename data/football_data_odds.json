@@ -1,626 +1,316 @@
 {
-  "generatedAt": "2026-12-07T17:03:42.602387+00:00",
+  "generatedAt": "2026-12-08T22:26:27.009648+00:00",
   "source": "Football-Data.co.uk — free pre-match fixture CSV",
   "sourceUrl": "https://www.football-data.co.uk/fixtures.csv",
   "downloaded": true,
-  "csvRows": 164,
-  "unmatchedRows": 159,
-  "futureRows": 7,
-  "futureSupportedRows": 6,
+  "csvRows": 38,
+  "unmatchedRows": 29,
+  "futureRows": 17,
+  "futureSupportedRows": 12,
   "unmatchedFutureExamples": [
     {
-      "division": "F2",
-      "date": "07/12/2026",
+      "division": "E1",
+      "date": "09/12/2026",
       "time": "19:45",
-      "home": "Rodez",
-      "away": "Reims"
+      "home": "Derby",
+      "away": "Bristol City"
+    },
+    {
+      "division": "E1",
+      "date": "09/12/2026",
+      "time": "19:45",
+      "home": "Lincoln",
+      "away": "Stoke"
+    },
+    {
+      "division": "E1",
+      "date": "09/12/2026",
+      "time": "19:45",
+      "home": "Preston",
+      "away": "Portsmouth"
     }
   ],
-  "matchedGames": 5,
+  "matchedGames": 9,
   "matches": {
-    "espn-401875011": {
+    "espn-401880101": {
       "1X2_A": {
-        "odd": 3.3,
-        "bookmaker": "Paddy Power",
-        "source": "Football-Data.co.uk — fixtures.csv",
-        "betanoInFeed": false,
-        "betanoConfirmedOnSlip": false,
-        "verifiedTeams": true,
-        "fairProbability": 0.28,
-        "fairMarketConsensus": 0.294429,
-        "fairBooks": 5,
-        "availableBookmakers": 5,
-        "quotes": [
-          {
-            "bookmaker": "Bet365",
-            "odd": 3.25,
-            "fairProbability": 0.291277
-          },
-          {
-            "bookmaker": "bwin",
-            "odd": 3.1,
-            "fairProbability": 0.303508
-          },
-          {
-            "bookmaker": "Betfred",
-            "odd": 3.2,
-            "fairProbability": 0.296839
-          },
-          {
-            "bookmaker": "BetVictor",
-            "odd": 3.1,
-            "fairProbability": 0.300519
-          },
-          {
-            "bookmaker": "Paddy Power",
-            "odd": 3.3,
-            "fairProbability": 0.28
-          }
-        ],
-        "priceCategory": "published-reference-not-live"
-      },
-      "1X2_D": {
-        "odd": 3.5,
-        "bookmaker": "bwin",
-        "source": "Football-Data.co.uk — fixtures.csv",
-        "betanoInFeed": false,
-        "betanoConfirmedOnSlip": false,
-        "verifiedTeams": true,
-        "fairProbability": 0.268821,
-        "fairMarketConsensus": 0.272964,
-        "fairBooks": 5,
-        "availableBookmakers": 5,
-        "quotes": [
-          {
-            "bookmaker": "Bet365",
-            "odd": 3.4,
-            "fairProbability": 0.278427
-          },
-          {
-            "bookmaker": "bwin",
-            "odd": 3.5,
-            "fairProbability": 0.268821
-          },
-          {
-            "bookmaker": "Betfred",
-            "odd": 3.5,
-            "fairProbability": 0.271396
-          },
-          {
-            "bookmaker": "BetVictor",
-            "odd": 3.5,
-            "fairProbability": 0.266174
-          },
-          {
-            "bookmaker": "Paddy Power",
-            "odd": 3.3,
-            "fairProbability": 0.28
-          }
-        ],
-        "priceCategory": "published-reference-not-live"
-      },
-      "1X2_H": {
-        "odd": 2.2,
+        "odd": 4.75,
         "bookmaker": "Bet365",
         "source": "Football-Data.co.uk — fixtures.csv",
         "betanoInFeed": false,
         "betanoConfirmedOnSlip": false,
         "verifiedTeams": true,
-        "fairProbability": 0.430296,
-        "fairMarketConsensus": 0.432608,
+        "fairProbability": 0.199611,
+        "fairMarketConsensus": 0.206497,
         "fairBooks": 5,
         "availableBookmakers": 5,
         "quotes": [
           {
             "bookmaker": "Bet365",
-            "odd": 2.2,
-            "fairProbability": 0.430296
-          },
-          {
-            "bookmaker": "bwin",
-            "odd": 2.2,
-            "fairProbability": 0.42767
-          },
-          {
-            "bookmaker": "Betfred",
-            "odd": 2.2,
-            "fairProbability": 0.431766
-          },
-          {
-            "bookmaker": "BetVictor",
-            "odd": 2.15,
-            "fairProbability": 0.433307
-          },
-          {
-            "bookmaker": "Paddy Power",
-            "odd": 2.1,
-            "fairProbability": 0.44
-          }
-        ],
-        "priceCategory": "published-reference-not-live"
-      },
-      "O25": {
-        "odd": 1.73,
-        "bookmaker": "Bet365",
-        "source": "Football-Data.co.uk — fixtures.csv",
-        "betanoInFeed": false,
-        "betanoConfirmedOnSlip": false,
-        "verifiedTeams": true,
-        "fairProbability": 0.548303,
-        "fairMarketConsensus": null,
-        "fairBooks": 1,
-        "availableBookmakers": 1,
-        "quotes": [
-          {
-            "bookmaker": "Bet365",
-            "odd": 1.73,
-            "fairProbability": 0.548303
-          }
-        ],
-        "priceCategory": "published-reference-not-live"
-      },
-      "U25": {
-        "odd": 2.1,
-        "bookmaker": "Bet365",
-        "source": "Football-Data.co.uk — fixtures.csv",
-        "betanoInFeed": false,
-        "betanoConfirmedOnSlip": false,
-        "verifiedTeams": true,
-        "fairProbability": 0.451697,
-        "fairMarketConsensus": null,
-        "fairBooks": 1,
-        "availableBookmakers": 1,
-        "quotes": [
-          {
-            "bookmaker": "Bet365",
-            "odd": 2.1,
-            "fairProbability": 0.451697
-          }
-        ],
-        "priceCategory": "published-reference-not-live"
-      }
-    },
-    "espn-401875107": {
-      "1X2_A": {
-        "odd": 5.25,
-        "bookmaker": "Bet365",
-        "source": "Football-Data.co.uk — fixtures.csv",
-        "betanoInFeed": false,
-        "betanoConfirmedOnSlip": false,
-        "verifiedTeams": true,
-        "fairProbability": 0.180986,
-        "fairMarketConsensus": 0.191594,
-        "fairBooks": 5,
-        "availableBookmakers": 5,
-        "quotes": [
-          {
-            "bookmaker": "Bet365",
-            "odd": 5.25,
-            "fairProbability": 0.180986
-          },
-          {
-            "bookmaker": "bwin",
-            "odd": 4.8,
-            "fairProbability": 0.196403
-          },
-          {
-            "bookmaker": "Betfred",
-            "odd": 5.0,
-            "fairProbability": 0.190694
-          },
-          {
-            "bookmaker": "BetVictor",
-            "odd": 4.8,
-            "fairProbability": 0.194558
-          },
-          {
-            "bookmaker": "Paddy Power",
             "odd": 4.75,
-            "fairProbability": 0.195328
+            "fairProbability": 0.199611
+          },
+          {
+            "bookmaker": "bwin",
+            "odd": 4.5,
+            "fairProbability": 0.210522
+          },
+          {
+            "bookmaker": "Betfred",
+            "odd": 4.33,
+            "fairProbability": 0.211095
+          },
+          {
+            "bookmaker": "BetVictor",
+            "odd": 4.5,
+            "fairProbability": 0.203663
+          },
+          {
+            "bookmaker": "Paddy Power",
+            "odd": 4.5,
+            "fairProbability": 0.207596
           }
         ],
         "priceCategory": "published-reference-not-live"
       },
       "1X2_D": {
-        "odd": 4.0,
+        "odd": 4.33,
         "bookmaker": "bwin",
         "source": "Football-Data.co.uk — fixtures.csv",
         "betanoInFeed": false,
         "betanoConfirmedOnSlip": false,
         "verifiedTeams": true,
-        "fairProbability": 0.235684,
-        "fairMarketConsensus": 0.239101,
+        "fairProbability": 0.218787,
+        "fairMarketConsensus": 0.220289,
         "fairBooks": 5,
         "availableBookmakers": 5,
         "quotes": [
           {
             "bookmaker": "Bet365",
-            "odd": 3.8,
-            "fairProbability": 0.250046
+            "odd": 4.2,
+            "fairProbability": 0.225751
           },
           {
             "bookmaker": "bwin",
-            "odd": 4.0,
-            "fairProbability": 0.235684
+            "odd": 4.33,
+            "fairProbability": 0.218787
           },
           {
             "bookmaker": "Betfred",
-            "odd": 4.0,
-            "fairProbability": 0.238367
+            "odd": 4.2,
+            "fairProbability": 0.217629
           },
           {
             "bookmaker": "BetVictor",
-            "odd": 3.9,
-            "fairProbability": 0.239456
+            "odd": 4.1,
+            "fairProbability": 0.223533
           },
           {
             "bookmaker": "Paddy Power",
-            "odd": 4.0,
-            "fairProbability": 0.231952
+            "odd": 4.33,
+            "fairProbability": 0.215747
           }
         ],
         "priceCategory": "published-reference-not-live"
       },
       "1X2_H": {
-        "odd": 1.67,
-        "bookmaker": "Bet365",
+        "odd": 1.66,
+        "bookmaker": "bwin",
         "source": "Football-Data.co.uk — fixtures.csv",
         "betanoInFeed": false,
         "betanoConfirmedOnSlip": false,
         "verifiedTeams": true,
-        "fairProbability": 0.568968,
-        "fairMarketConsensus": 0.569305,
+        "fairProbability": 0.570691,
+        "fairMarketConsensus": 0.573213,
         "fairBooks": 5,
         "availableBookmakers": 5,
         "quotes": [
           {
             "bookmaker": "Bet365",
-            "odd": 1.67,
-            "fairProbability": 0.568968
+            "odd": 1.65,
+            "fairProbability": 0.574638
           },
           {
             "bookmaker": "bwin",
             "odd": 1.66,
-            "fairProbability": 0.567913
+            "fairProbability": 0.570691
           },
           {
             "bookmaker": "Betfred",
-            "odd": 1.67,
-            "fairProbability": 0.570939
+            "odd": 1.6,
+            "fairProbability": 0.571276
           },
           {
             "bookmaker": "BetVictor",
-            "odd": 1.65,
-            "fairProbability": 0.565986
+            "odd": 1.6,
+            "fairProbability": 0.572803
           },
           {
             "bookmaker": "Paddy Power",
             "odd": 1.62,
-            "fairProbability": 0.57272
+            "fairProbability": 0.576657
           }
         ],
         "priceCategory": "published-reference-not-live"
       },
       "O25": {
-        "odd": 1.73,
+        "odd": 1.53,
         "bookmaker": "Bet365",
         "source": "Football-Data.co.uk — fixtures.csv",
         "betanoInFeed": false,
         "betanoConfirmedOnSlip": false,
         "verifiedTeams": true,
-        "fairProbability": 0.548303,
+        "fairProbability": 0.620347,
         "fairMarketConsensus": null,
         "fairBooks": 1,
         "availableBookmakers": 1,
         "quotes": [
           {
             "bookmaker": "Bet365",
-            "odd": 1.73,
-            "fairProbability": 0.548303
+            "odd": 1.53,
+            "fairProbability": 0.620347
           }
         ],
         "priceCategory": "published-reference-not-live"
       },
       "U25": {
-        "odd": 2.1,
+        "odd": 2.5,
         "bookmaker": "Bet365",
         "source": "Football-Data.co.uk — fixtures.csv",
         "betanoInFeed": false,
         "betanoConfirmedOnSlip": false,
         "verifiedTeams": true,
-        "fairProbability": 0.451697,
+        "fairProbability": 0.379653,
         "fairMarketConsensus": null,
         "fairBooks": 1,
         "availableBookmakers": 1,
         "quotes": [
           {
             "bookmaker": "Bet365",
-            "odd": 2.1,
-            "fairProbability": 0.451697
+            "odd": 2.5,
+            "fairProbability": 0.379653
           }
         ],
         "priceCategory": "published-reference-not-live"
       }
     },
-    "espn-401885384": {
+    "espn-401899503": {
       "1X2_A": {
-        "odd": 4.0,
+        "odd": 4.5,
         "bookmaker": "Bet365",
         "source": "Football-Data.co.uk — fixtures.csv",
         "betanoInFeed": false,
         "betanoConfirmedOnSlip": false,
         "verifiedTeams": true,
-        "fairProbability": 0.231622,
-        "fairMarketConsensus": 0.238301,
-        "fairBooks": 5,
-        "availableBookmakers": 5,
-        "quotes": [
-          {
-            "bookmaker": "Bet365",
-            "odd": 4.0,
-            "fairProbability": 0.231622
-          },
-          {
-            "bookmaker": "bwin",
-            "odd": 3.9,
-            "fairProbability": 0.238095
-          },
-          {
-            "bookmaker": "Betfred",
-            "odd": 3.75,
-            "fairProbability": 0.243306
-          },
-          {
-            "bookmaker": "BetVictor",
-            "odd": 3.9,
-            "fairProbability": 0.235008
-          },
-          {
-            "bookmaker": "Paddy Power",
-            "odd": 3.8,
-            "fairProbability": 0.243476
-          }
-        ],
-        "priceCategory": "published-reference-not-live"
-      },
-      "1X2_D": {
-        "odd": 3.4,
-        "bookmaker": "BetVictor",
-        "source": "Football-Data.co.uk — fixtures.csv",
-        "betanoInFeed": false,
-        "betanoConfirmedOnSlip": false,
-        "verifiedTeams": true,
-        "fairProbability": 0.269568,
-        "fairMarketConsensus": 0.276928,
-        "fairBooks": 5,
-        "availableBookmakers": 5,
-        "quotes": [
-          {
-            "bookmaker": "Bet365",
-            "odd": 3.3,
-            "fairProbability": 0.280754
-          },
-          {
-            "bookmaker": "bwin",
-            "odd": 3.25,
-            "fairProbability": 0.285714
-          },
-          {
-            "bookmaker": "Betfred",
-            "odd": 3.3,
-            "fairProbability": 0.276484
-          },
-          {
-            "bookmaker": "BetVictor",
-            "odd": 3.4,
-            "fairProbability": 0.269568
-          },
-          {
-            "bookmaker": "Paddy Power",
-            "odd": 3.4,
-            "fairProbability": 0.272121
-          }
-        ],
-        "priceCategory": "published-reference-not-live"
-      },
-      "1X2_H": {
-        "odd": 1.95,
-        "bookmaker": "bwin",
-        "source": "Football-Data.co.uk — fixtures.csv",
-        "betanoInFeed": false,
-        "betanoConfirmedOnSlip": false,
-        "verifiedTeams": true,
-        "fairProbability": 0.47619,
-        "fairMarketConsensus": 0.48477,
-        "fairBooks": 5,
-        "availableBookmakers": 5,
-        "quotes": [
-          {
-            "bookmaker": "Bet365",
-            "odd": 1.9,
-            "fairProbability": 0.487625
-          },
-          {
-            "bookmaker": "bwin",
-            "odd": 1.95,
-            "fairProbability": 0.47619
-          },
-          {
-            "bookmaker": "Betfred",
-            "odd": 1.9,
-            "fairProbability": 0.48021
-          },
-          {
-            "bookmaker": "BetVictor",
-            "odd": 1.85,
-            "fairProbability": 0.495423
-          },
-          {
-            "bookmaker": "Paddy Power",
-            "odd": 1.91,
-            "fairProbability": 0.484403
-          }
-        ],
-        "priceCategory": "published-reference-not-live"
-      },
-      "O25": {
-        "odd": 2.05,
-        "bookmaker": "Bet365",
-        "source": "Football-Data.co.uk — fixtures.csv",
-        "betanoInFeed": false,
-        "betanoConfirmedOnSlip": false,
-        "verifiedTeams": true,
-        "fairProbability": 0.460526,
-        "fairMarketConsensus": null,
-        "fairBooks": 1,
-        "availableBookmakers": 1,
-        "quotes": [
-          {
-            "bookmaker": "Bet365",
-            "odd": 2.05,
-            "fairProbability": 0.460526
-          }
-        ],
-        "priceCategory": "published-reference-not-live"
-      },
-      "U25": {
-        "odd": 1.75,
-        "bookmaker": "Bet365",
-        "source": "Football-Data.co.uk — fixtures.csv",
-        "betanoInFeed": false,
-        "betanoConfirmedOnSlip": false,
-        "verifiedTeams": true,
-        "fairProbability": 0.539474,
-        "fairMarketConsensus": null,
-        "fairBooks": 1,
-        "availableBookmakers": 1,
-        "quotes": [
-          {
-            "bookmaker": "Bet365",
-            "odd": 1.75,
-            "fairProbability": 0.539474
-          }
-        ],
-        "priceCategory": "published-reference-not-live"
-      }
-    },
-    "espn-401882778": {
-      "1X2_A": {
-        "odd": 7.5,
-        "bookmaker": "Bet365",
-        "source": "Football-Data.co.uk — fixtures.csv",
-        "betanoInFeed": false,
-        "betanoConfirmedOnSlip": false,
-        "verifiedTeams": true,
-        "fairProbability": 0.125812,
-        "fairMarketConsensus": 0.133064,
-        "fairBooks": 5,
-        "availableBookmakers": 5,
-        "quotes": [
-          {
-            "bookmaker": "Bet365",
-            "odd": 7.5,
-            "fairProbability": 0.125812
-          },
-          {
-            "bookmaker": "bwin",
-            "odd": 6.75,
-            "fairProbability": 0.14103
-          },
-          {
-            "bookmaker": "Betfred",
-            "odd": 7.0,
-            "fairProbability": 0.134831
-          },
-          {
-            "bookmaker": "BetVictor",
-            "odd": 7.0,
-            "fairProbability": 0.131292
-          },
-          {
-            "bookmaker": "Paddy Power",
-            "odd": 7.0,
-            "fairProbability": 0.132353
-          }
-        ],
-        "priceCategory": "published-reference-not-live"
-      },
-      "1X2_D": {
-        "odd": 4.6,
-        "bookmaker": "bwin",
-        "source": "Football-Data.co.uk — fixtures.csv",
-        "betanoInFeed": false,
-        "betanoConfirmedOnSlip": false,
-        "verifiedTeams": true,
-        "fairProbability": 0.206947,
-        "fairMarketConsensus": 0.208901,
+        "fairProbability": 0.206279,
+        "fairMarketConsensus": 0.212721,
         "fairBooks": 5,
         "availableBookmakers": 5,
         "quotes": [
           {
             "bookmaker": "Bet365",
             "odd": 4.5,
-            "fairProbability": 0.209687
+            "fairProbability": 0.206279
           },
           {
             "bookmaker": "bwin",
-            "odd": 4.6,
-            "fairProbability": 0.206947
+            "odd": 4.4,
+            "fairProbability": 0.212013
           },
           {
             "bookmaker": "Betfred",
-            "odd": 4.5,
-            "fairProbability": 0.209738
+            "odd": 4.2,
+            "fairProbability": 0.217656
           },
           {
             "bookmaker": "BetVictor",
             "odd": 4.33,
-            "fairProbability": 0.21225
+            "fairProbability": 0.210534
           },
           {
             "bookmaker": "Paddy Power",
-            "odd": 4.5,
-            "fairProbability": 0.205882
+            "odd": 4.2,
+            "fairProbability": 0.217121
           }
         ],
         "priceCategory": "published-reference-not-live"
       },
-      "1X2_H": {
-        "odd": 1.46,
+      "1X2_D": {
+        "odd": 3.75,
         "bookmaker": "bwin",
         "source": "Football-Data.co.uk — fixtures.csv",
         "betanoInFeed": false,
         "betanoConfirmedOnSlip": false,
         "verifiedTeams": true,
-        "fairProbability": 0.652023,
-        "fairMarketConsensus": 0.658036,
+        "fairProbability": 0.248762,
+        "fairMarketConsensus": 0.250652,
         "fairBooks": 5,
         "availableBookmakers": 5,
         "quotes": [
           {
             "bookmaker": "Bet365",
-            "odd": 1.42,
-            "fairProbability": 0.664501
+            "odd": 3.7,
+            "fairProbability": 0.25088
           },
           {
             "bookmaker": "bwin",
-            "odd": 1.46,
-            "fairProbability": 0.652023
+            "odd": 3.75,
+            "fairProbability": 0.248762
           },
           {
             "bookmaker": "Betfred",
-            "odd": 1.44,
-            "fairProbability": 0.655431
+            "odd": 3.6,
+            "fairProbability": 0.253932
           },
           {
             "bookmaker": "BetVictor",
-            "odd": 1.4,
-            "fairProbability": 0.656458
+            "odd": 3.6,
+            "fairProbability": 0.253225
           },
           {
             "bookmaker": "Paddy Power",
-            "odd": 1.4,
-            "fairProbability": 0.661765
+            "odd": 3.7,
+            "fairProbability": 0.246462
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "1X2_H": {
+        "odd": 1.73,
+        "bookmaker": "bwin",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.539224,
+        "fairMarketConsensus": 0.536627,
+        "fairBooks": 5,
+        "availableBookmakers": 5,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 1.71,
+            "fairProbability": 0.54284
+          },
+          {
+            "bookmaker": "bwin",
+            "odd": 1.73,
+            "fairProbability": 0.539224
+          },
+          {
+            "bookmaker": "Betfred",
+            "odd": 1.73,
+            "fairProbability": 0.528413
+          },
+          {
+            "bookmaker": "BetVictor",
+            "odd": 1.7,
+            "fairProbability": 0.536241
+          },
+          {
+            "bookmaker": "Paddy Power",
+            "odd": 1.7,
+            "fairProbability": 0.536417
           }
         ],
         "priceCategory": "published-reference-not-live"
@@ -666,7 +356,493 @@
         "priceCategory": "published-reference-not-live"
       }
     },
-    "espn-401883098": {
+    "espn-401899509": {
+      "1X2_A": {
+        "odd": 2.4,
+        "bookmaker": "bwin",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.386662,
+        "fairMarketConsensus": 0.386843,
+        "fairBooks": 5,
+        "availableBookmakers": 5,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 2.33,
+            "fairProbability": 0.399235
+          },
+          {
+            "bookmaker": "bwin",
+            "odd": 2.4,
+            "fairProbability": 0.386662
+          },
+          {
+            "bookmaker": "Betfred",
+            "odd": 2.38,
+            "fairProbability": 0.385486
+          },
+          {
+            "bookmaker": "BetVictor",
+            "odd": 2.38,
+            "fairProbability": 0.383085
+          },
+          {
+            "bookmaker": "Paddy Power",
+            "odd": 2.4,
+            "fairProbability": 0.379747
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "1X2_D": {
+        "odd": 3.2,
+        "bookmaker": "Bet365",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.290693,
+        "fairMarketConsensus": 0.294346,
+        "fairBooks": 5,
+        "availableBookmakers": 5,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 3.2,
+            "fairProbability": 0.290693
+          },
+          {
+            "bookmaker": "bwin",
+            "odd": 3.2,
+            "fairProbability": 0.289997
+          },
+          {
+            "bookmaker": "Betfred",
+            "odd": 3.1,
+            "fairProbability": 0.295953
+          },
+          {
+            "bookmaker": "BetVictor",
+            "odd": 3.13,
+            "fairProbability": 0.291292
+          },
+          {
+            "bookmaker": "Paddy Power",
+            "odd": 3.0,
+            "fairProbability": 0.303797
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "1X2_H": {
+        "odd": 3.0,
+        "bookmaker": "Bet365",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.310072,
+        "fairMarketConsensus": 0.318811,
+        "fairBooks": 5,
+        "availableBookmakers": 5,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 3.0,
+            "fairProbability": 0.310072
+          },
+          {
+            "bookmaker": "bwin",
+            "odd": 2.87,
+            "fairProbability": 0.323341
+          },
+          {
+            "bookmaker": "Betfred",
+            "odd": 2.88,
+            "fairProbability": 0.318561
+          },
+          {
+            "bookmaker": "BetVictor",
+            "odd": 2.8,
+            "fairProbability": 0.325623
+          },
+          {
+            "bookmaker": "Paddy Power",
+            "odd": 2.88,
+            "fairProbability": 0.316456
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "O25": {
+        "odd": 2.15,
+        "bookmaker": "Bet365",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.437173,
+        "fairMarketConsensus": null,
+        "fairBooks": 1,
+        "availableBookmakers": 1,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 2.15,
+            "fairProbability": 0.437173
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "U25": {
+        "odd": 1.67,
+        "bookmaker": "Bet365",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.562827,
+        "fairMarketConsensus": null,
+        "fairBooks": 1,
+        "availableBookmakers": 1,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 1.67,
+            "fairProbability": 0.562827
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      }
+    },
+    "espn-401899505": {
+      "1X2_A": {
+        "odd": 3.4,
+        "bookmaker": "Bet365",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.272836,
+        "fairMarketConsensus": 0.274696,
+        "fairBooks": 5,
+        "availableBookmakers": 5,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 3.4,
+            "fairProbability": 0.272836
+          },
+          {
+            "bookmaker": "bwin",
+            "odd": 3.3,
+            "fairProbability": 0.28
+          },
+          {
+            "bookmaker": "Betfred",
+            "odd": 3.4,
+            "fairProbability": 0.269119
+          },
+          {
+            "bookmaker": "BetVictor",
+            "odd": 3.2,
+            "fairProbability": 0.285028
+          },
+          {
+            "bookmaker": "Paddy Power",
+            "odd": 3.4,
+            "fairProbability": 0.266497
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "1X2_D": {
+        "odd": 3.3,
+        "bookmaker": "bwin",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.28,
+        "fairMarketConsensus": 0.288653,
+        "fairBooks": 5,
+        "availableBookmakers": 5,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 3.25,
+            "fairProbability": 0.285429
+          },
+          {
+            "bookmaker": "bwin",
+            "odd": 3.3,
+            "fairProbability": 0.28
+          },
+          {
+            "bookmaker": "Betfred",
+            "odd": 3.1,
+            "fairProbability": 0.295163
+          },
+          {
+            "bookmaker": "BetVictor",
+            "odd": 3.25,
+            "fairProbability": 0.280643
+          },
+          {
+            "bookmaker": "Paddy Power",
+            "odd": 3.0,
+            "fairProbability": 0.30203
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "1X2_H": {
+        "odd": 2.1,
+        "bookmaker": "Bet365",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.441735,
+        "fairMarketConsensus": 0.436651,
+        "fairBooks": 5,
+        "availableBookmakers": 5,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 2.1,
+            "fairProbability": 0.441735
+          },
+          {
+            "bookmaker": "bwin",
+            "odd": 2.1,
+            "fairProbability": 0.44
+          },
+          {
+            "bookmaker": "Betfred",
+            "odd": 2.1,
+            "fairProbability": 0.435717
+          },
+          {
+            "bookmaker": "BetVictor",
+            "odd": 2.1,
+            "fairProbability": 0.434329
+          },
+          {
+            "bookmaker": "Paddy Power",
+            "odd": 2.1,
+            "fairProbability": 0.431472
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "O25": {
+        "odd": 2.0,
+        "bookmaker": "Bet365",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.473684,
+        "fairMarketConsensus": null,
+        "fairBooks": 1,
+        "availableBookmakers": 1,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 2.0,
+            "fairProbability": 0.473684
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "U25": {
+        "odd": 1.8,
+        "bookmaker": "Bet365",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.526316,
+        "fairMarketConsensus": null,
+        "fairBooks": 1,
+        "availableBookmakers": 1,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 1.8,
+            "fairProbability": 0.526316
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      }
+    },
+    "espn-401899504": {
+      "1X2_A": {
+        "odd": 2.87,
+        "bookmaker": "Bet365",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.320344,
+        "fairMarketConsensus": 0.326977,
+        "fairBooks": 5,
+        "availableBookmakers": 5,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 2.87,
+            "fairProbability": 0.320344
+          },
+          {
+            "bookmaker": "bwin",
+            "odd": 2.8,
+            "fairProbability": 0.331361
+          },
+          {
+            "bookmaker": "Betfred",
+            "odd": 2.8,
+            "fairProbability": 0.325744
+          },
+          {
+            "bookmaker": "BetVictor",
+            "odd": 2.75,
+            "fairProbability": 0.331693
+          },
+          {
+            "bookmaker": "Paddy Power",
+            "odd": 2.8,
+            "fairProbability": 0.325744
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "1X2_D": {
+        "odd": 3.2,
+        "bookmaker": "bwin",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.289941,
+        "fairMarketConsensus": 0.292002,
+        "fairBooks": 5,
+        "availableBookmakers": 5,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 3.1,
+            "fairProbability": 0.296577
+          },
+          {
+            "bookmaker": "bwin",
+            "odd": 3.2,
+            "fairProbability": 0.289941
+          },
+          {
+            "bookmaker": "Betfred",
+            "odd": 3.1,
+            "fairProbability": 0.294221
+          },
+          {
+            "bookmaker": "BetVictor",
+            "odd": 3.2,
+            "fairProbability": 0.285049
+          },
+          {
+            "bookmaker": "Paddy Power",
+            "odd": 3.1,
+            "fairProbability": 0.294221
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "1X2_H": {
+        "odd": 2.45,
+        "bookmaker": "bwin",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.378698,
+        "fairMarketConsensus": 0.381021,
+        "fairBooks": 5,
+        "availableBookmakers": 5,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 2.4,
+            "fairProbability": 0.383079
+          },
+          {
+            "bookmaker": "bwin",
+            "odd": 2.45,
+            "fairProbability": 0.378698
+          },
+          {
+            "bookmaker": "Betfred",
+            "odd": 2.4,
+            "fairProbability": 0.380035
+          },
+          {
+            "bookmaker": "BetVictor",
+            "odd": 2.38,
+            "fairProbability": 0.383259
+          },
+          {
+            "bookmaker": "Paddy Power",
+            "odd": 2.4,
+            "fairProbability": 0.380035
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "O25": {
+        "odd": 2.08,
+        "bookmaker": "Bet365",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.454068,
+        "fairMarketConsensus": null,
+        "fairBooks": 1,
+        "availableBookmakers": 1,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 2.08,
+            "fairProbability": 0.454068
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "U25": {
+        "odd": 1.73,
+        "bookmaker": "Bet365",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.545932,
+        "fairMarketConsensus": null,
+        "fairBooks": 1,
+        "availableBookmakers": 1,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 1.73,
+            "fairProbability": 0.545932
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      }
+    },
+    "espn-401899501": {
       "1X2_A": {
         "odd": 4.0,
         "bookmaker": "Bet365",
@@ -674,155 +850,641 @@
         "betanoInFeed": false,
         "betanoConfirmedOnSlip": false,
         "verifiedTeams": true,
-        "fairProbability": 0.227696,
-        "fairMarketConsensus": 0.230686,
+        "fairProbability": 0.23011,
+        "fairMarketConsensus": 0.239926,
         "fairBooks": 5,
         "availableBookmakers": 5,
         "quotes": [
           {
             "bookmaker": "Bet365",
             "odd": 4.0,
-            "fairProbability": 0.227696
+            "fairProbability": 0.23011
           },
           {
             "bookmaker": "bwin",
-            "odd": 3.8,
-            "fairProbability": 0.238292
+            "odd": 3.75,
+            "fairProbability": 0.247096
           },
           {
             "bookmaker": "Betfred",
-            "odd": 4.0,
-            "fairProbability": 0.228373
+            "odd": 3.75,
+            "fairProbability": 0.242424
           },
           {
             "bookmaker": "BetVictor",
-            "odd": 3.9,
-            "fairProbability": 0.23424
+            "odd": 3.8,
+            "fairProbability": 0.24
           },
           {
             "bookmaker": "Paddy Power",
-            "odd": 4.0,
-            "fairProbability": 0.224828
+            "odd": 3.8,
+            "fairProbability": 0.24
           }
         ],
         "priceCategory": "published-reference-not-live"
       },
       "1X2_D": {
-        "odd": 4.0,
-        "bookmaker": "BetVictor",
+        "odd": 3.6,
+        "bookmaker": "Bet365",
         "source": "Football-Data.co.uk — fixtures.csv",
         "betanoInFeed": false,
         "betanoConfirmedOnSlip": false,
         "verifiedTeams": true,
-        "fairProbability": 0.228384,
-        "fairMarketConsensus": 0.237323,
+        "fairProbability": 0.255678,
+        "fairMarketConsensus": 0.254452,
         "fairBooks": 5,
         "availableBookmakers": 5,
         "quotes": [
           {
             "bookmaker": "Bet365",
-            "odd": 3.8,
-            "fairProbability": 0.23968
+            "odd": 3.6,
+            "fairProbability": 0.255678
           },
           {
             "bookmaker": "bwin",
-            "odd": 3.8,
-            "fairProbability": 0.238292
+            "odd": 3.6,
+            "fairProbability": 0.257391
           },
           {
             "bookmaker": "Betfred",
-            "odd": 3.75,
-            "fairProbability": 0.243598
+            "odd": 3.6,
+            "fairProbability": 0.252525
           },
           {
             "bookmaker": "BetVictor",
-            "odd": 4.0,
-            "fairProbability": 0.228384
+            "odd": 3.6,
+            "fairProbability": 0.253333
           },
           {
             "bookmaker": "Paddy Power",
-            "odd": 3.8,
-            "fairProbability": 0.236661
+            "odd": 3.6,
+            "fairProbability": 0.253333
           }
         ],
         "priceCategory": "published-reference-not-live"
       },
       "1X2_H": {
-        "odd": 1.73,
+        "odd": 1.87,
         "bookmaker": "bwin",
         "source": "Football-Data.co.uk — fixtures.csv",
         "betanoInFeed": false,
         "betanoConfirmedOnSlip": false,
         "verifiedTeams": true,
-        "fairProbability": 0.523416,
-        "fairMarketConsensus": 0.531991,
+        "fairProbability": 0.495513,
+        "fairMarketConsensus": 0.505622,
         "fairBooks": 5,
         "availableBookmakers": 5,
         "quotes": [
           {
             "bookmaker": "Bet365",
-            "odd": 1.71,
-            "fairProbability": 0.532623
+            "odd": 1.79,
+            "fairProbability": 0.514212
           },
           {
             "bookmaker": "bwin",
-            "odd": 1.73,
-            "fairProbability": 0.523416
+            "odd": 1.87,
+            "fairProbability": 0.495513
           },
           {
             "bookmaker": "Betfred",
-            "odd": 1.73,
-            "fairProbability": 0.52803
+            "odd": 1.8,
+            "fairProbability": 0.505051
           },
           {
             "bookmaker": "BetVictor",
-            "odd": 1.7,
-            "fairProbability": 0.537375
+            "odd": 1.8,
+            "fairProbability": 0.506667
           },
           {
             "bookmaker": "Paddy Power",
-            "odd": 1.67,
-            "fairProbability": 0.538511
+            "odd": 1.8,
+            "fairProbability": 0.506667
           }
         ],
         "priceCategory": "published-reference-not-live"
       },
       "O25": {
-        "odd": 1.5,
+        "odd": 1.7,
         "bookmaker": "Bet365",
         "source": "Football-Data.co.uk — fixtures.csv",
         "betanoInFeed": false,
         "betanoConfirmedOnSlip": false,
         "verifiedTeams": true,
-        "fairProbability": 0.625,
+        "fairProbability": 0.552632,
         "fairMarketConsensus": null,
         "fairBooks": 1,
         "availableBookmakers": 1,
         "quotes": [
           {
             "bookmaker": "Bet365",
-            "odd": 1.5,
-            "fairProbability": 0.625
+            "odd": 1.7,
+            "fairProbability": 0.552632
           }
         ],
         "priceCategory": "published-reference-not-live"
       },
       "U25": {
-        "odd": 2.5,
+        "odd": 2.1,
         "bookmaker": "Bet365",
         "source": "Football-Data.co.uk — fixtures.csv",
         "betanoInFeed": false,
         "betanoConfirmedOnSlip": false,
         "verifiedTeams": true,
-        "fairProbability": 0.375,
+        "fairProbability": 0.447368,
         "fairMarketConsensus": null,
         "fairBooks": 1,
         "availableBookmakers": 1,
         "quotes": [
           {
             "bookmaker": "Bet365",
-            "odd": 2.5,
-            "fairProbability": 0.375
+            "odd": 2.1,
+            "fairProbability": 0.447368
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      }
+    },
+    "espn-401883122": {
+      "1X2_A": {
+        "odd": 2.87,
+        "bookmaker": "Bet365",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.323523,
+        "fairMarketConsensus": 0.345683,
+        "fairBooks": 5,
+        "availableBookmakers": 5,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 2.87,
+            "fairProbability": 0.323523
+          },
+          {
+            "bookmaker": "bwin",
+            "odd": 2.75,
+            "fairProbability": 0.330078
+          },
+          {
+            "bookmaker": "Betfred",
+            "odd": 2.75,
+            "fairProbability": 0.331693
+          },
+          {
+            "bookmaker": "BetVictor",
+            "odd": 2.75,
+            "fairProbability": 0.331693
+          },
+          {
+            "bookmaker": "Paddy Power",
+            "odd": 2.2,
+            "fairProbability": 0.411429
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "1X2_D": {
+        "odd": 3.3,
+        "bookmaker": "Bet365",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.281367,
+        "fairMarketConsensus": 0.281882,
+        "fairBooks": 5,
+        "availableBookmakers": 5,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 3.3,
+            "fairProbability": 0.281367
+          },
+          {
+            "bookmaker": "bwin",
+            "odd": 3.2,
+            "fairProbability": 0.283661
+          },
+          {
+            "bookmaker": "Betfred",
+            "odd": 3.2,
+            "fairProbability": 0.285049
+          },
+          {
+            "bookmaker": "BetVictor",
+            "odd": 3.2,
+            "fairProbability": 0.285049
+          },
+          {
+            "bookmaker": "Paddy Power",
+            "odd": 3.3,
+            "fairProbability": 0.274286
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "1X2_H": {
+        "odd": 2.88,
+        "bookmaker": "Paddy Power",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.314286,
+        "fairMarketConsensus": 0.372435,
+        "fairBooks": 5,
+        "availableBookmakers": 5,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 2.35,
+            "fairProbability": 0.395111
+          },
+          {
+            "bookmaker": "bwin",
+            "odd": 2.35,
+            "fairProbability": 0.386261
+          },
+          {
+            "bookmaker": "Betfred",
+            "odd": 2.38,
+            "fairProbability": 0.383259
+          },
+          {
+            "bookmaker": "BetVictor",
+            "odd": 2.38,
+            "fairProbability": 0.383259
+          },
+          {
+            "bookmaker": "Paddy Power",
+            "odd": 2.88,
+            "fairProbability": 0.314286
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "O25": {
+        "odd": 2.05,
+        "bookmaker": "Bet365",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.460526,
+        "fairMarketConsensus": null,
+        "fairBooks": 1,
+        "availableBookmakers": 1,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 2.05,
+            "fairProbability": 0.460526
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "U25": {
+        "odd": 1.75,
+        "bookmaker": "Bet365",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.539474,
+        "fairMarketConsensus": null,
+        "fairBooks": 1,
+        "availableBookmakers": 1,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 1.75,
+            "fairProbability": 0.539474
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      }
+    },
+    "espn-401883120": {
+      "1X2_A": {
+        "odd": 5.25,
+        "bookmaker": "Bet365",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.176014,
+        "fairMarketConsensus": 0.18655,
+        "fairBooks": 5,
+        "availableBookmakers": 5,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 5.25,
+            "fairProbability": 0.176014
+          },
+          {
+            "bookmaker": "bwin",
+            "odd": 4.75,
+            "fairProbability": 0.192536
+          },
+          {
+            "bookmaker": "Betfred",
+            "odd": 5.0,
+            "fairProbability": 0.181226
+          },
+          {
+            "bookmaker": "BetVictor",
+            "odd": 5.0,
+            "fairProbability": 0.182622
+          },
+          {
+            "bookmaker": "Paddy Power",
+            "odd": 4.5,
+            "fairProbability": 0.200351
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "1X2_D": {
+        "odd": 4.2,
+        "bookmaker": "Bet365",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.220017,
+        "fairMarketConsensus": 0.225772,
+        "fairBooks": 5,
+        "availableBookmakers": 5,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 4.2,
+            "fairProbability": 0.220017
+          },
+          {
+            "bookmaker": "bwin",
+            "odd": 4.0,
+            "fairProbability": 0.228637
+          },
+          {
+            "bookmaker": "Betfred",
+            "odd": 4.0,
+            "fairProbability": 0.226532
+          },
+          {
+            "bookmaker": "BetVictor",
+            "odd": 4.0,
+            "fairProbability": 0.228277
+          },
+          {
+            "bookmaker": "Paddy Power",
+            "odd": 4.0,
+            "fairProbability": 0.225395
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "1X2_H": {
+        "odd": 1.58,
+        "bookmaker": "bwin",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.578827,
+        "fairMarketConsensus": 0.587679,
+        "fairBooks": 5,
+        "availableBookmakers": 5,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 1.53,
+            "fairProbability": 0.603969
+          },
+          {
+            "bookmaker": "bwin",
+            "odd": 1.58,
+            "fairProbability": 0.578827
+          },
+          {
+            "bookmaker": "Betfred",
+            "odd": 1.53,
+            "fairProbability": 0.592242
+          },
+          {
+            "bookmaker": "BetVictor",
+            "odd": 1.55,
+            "fairProbability": 0.589102
+          },
+          {
+            "bookmaker": "Paddy Power",
+            "odd": 1.57,
+            "fairProbability": 0.574254
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "O25": {
+        "odd": 1.67,
+        "bookmaker": "Bet365",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.562827,
+        "fairMarketConsensus": null,
+        "fairBooks": 1,
+        "availableBookmakers": 1,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 1.67,
+            "fairProbability": 0.562827
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "U25": {
+        "odd": 2.15,
+        "bookmaker": "Bet365",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.437173,
+        "fairMarketConsensus": null,
+        "fairBooks": 1,
+        "availableBookmakers": 1,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 2.15,
+            "fairProbability": 0.437173
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      }
+    },
+    "espn-401883142": {
+      "1X2_A": {
+        "odd": 4.1,
+        "bookmaker": "Bet365",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.227256,
+        "fairMarketConsensus": 0.233075,
+        "fairBooks": 5,
+        "availableBookmakers": 5,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 4.1,
+            "fairProbability": 0.227256
+          },
+          {
+            "bookmaker": "bwin",
+            "odd": 3.8,
+            "fairProbability": 0.238395
+          },
+          {
+            "bookmaker": "Betfred",
+            "odd": 3.75,
+            "fairProbability": 0.242276
+          },
+          {
+            "bookmaker": "BetVictor",
+            "odd": 3.9,
+            "fairProbability": 0.233342
+          },
+          {
+            "bookmaker": "Paddy Power",
+            "odd": 4.0,
+            "fairProbability": 0.224105
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "1X2_D": {
+        "odd": 3.4,
+        "bookmaker": "Paddy Power",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.263653,
+        "fairMarketConsensus": 0.279557,
+        "fairBooks": 5,
+        "availableBookmakers": 5,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 3.3,
+            "fairProbability": 0.282349
+          },
+          {
+            "bookmaker": "bwin",
+            "odd": 3.1,
+            "fairProbability": 0.292226
+          },
+          {
+            "bookmaker": "Betfred",
+            "odd": 3.25,
+            "fairProbability": 0.279549
+          },
+          {
+            "bookmaker": "BetVictor",
+            "odd": 3.25,
+            "fairProbability": 0.28001
+          },
+          {
+            "bookmaker": "Paddy Power",
+            "odd": 3.4,
+            "fairProbability": 0.263653
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "1X2_H": {
+        "odd": 1.93,
+        "bookmaker": "bwin",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.469379,
+        "fairMarketConsensus": 0.487368,
+        "fairBooks": 5,
+        "availableBookmakers": 5,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 1.9,
+            "fairProbability": 0.490395
+          },
+          {
+            "bookmaker": "bwin",
+            "odd": 1.93,
+            "fairProbability": 0.469379
+          },
+          {
+            "bookmaker": "Betfred",
+            "odd": 1.9,
+            "fairProbability": 0.478176
+          },
+          {
+            "bookmaker": "BetVictor",
+            "odd": 1.87,
+            "fairProbability": 0.486648
+          },
+          {
+            "bookmaker": "Paddy Power",
+            "odd": 1.75,
+            "fairProbability": 0.512241
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "O25": {
+        "odd": 2.25,
+        "bookmaker": "Bet365",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.418605,
+        "fairMarketConsensus": null,
+        "fairBooks": 1,
+        "availableBookmakers": 1,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 2.25,
+            "fairProbability": 0.418605
+          }
+        ],
+        "priceCategory": "published-reference-not-live"
+      },
+      "U25": {
+        "odd": 1.62,
+        "bookmaker": "Bet365",
+        "source": "Football-Data.co.uk — fixtures.csv",
+        "betanoInFeed": false,
+        "betanoConfirmedOnSlip": false,
+        "verifiedTeams": true,
+        "fairProbability": 0.581395,
+        "fairMarketConsensus": null,
+        "fairBooks": 1,
+        "availableBookmakers": 1,
+        "quotes": [
+          {
+            "bookmaker": "Bet365",
+            "odd": 1.62,
+            "fairProbability": 0.581395
           }
         ],
         "priceCategory": "published-reference-not-live"
@@ -830,35 +1492,59 @@
     }
   },
   "matchEvidence": {
-    "espn-401875011": {
-      "competition": "I1",
-      "publishedHome": "Venezia",
-      "publishedAway": "Sassuolo",
-      "kickoffUtc": "2026-12-07T17:30:00+00:00"
+    "espn-401880101": {
+      "competition": "E1",
+      "publishedHome": "Southampton",
+      "publishedAway": "Burnley",
+      "kickoffUtc": "2026-12-09T20:00:00+00:00"
     },
-    "espn-401875107": {
-      "competition": "I1",
-      "publishedHome": "Fiorentina",
-      "publishedAway": "Cagliari",
-      "kickoffUtc": "2026-12-07T19:45:00+00:00"
+    "espn-401899503": {
+      "competition": "I2",
+      "publishedHome": "Verona",
+      "publishedAway": "Avellino",
+      "kickoffUtc": "2026-12-09T18:00:00+00:00"
     },
-    "espn-401885384": {
-      "competition": "P1",
-      "publishedHome": "Alverca",
-      "publishedAway": "Moreirense",
-      "kickoffUtc": "2026-12-07T20:15:00+00:00"
+    "espn-401899509": {
+      "competition": "I2",
+      "publishedHome": "Arezzo",
+      "publishedAway": "Cesena",
+      "kickoffUtc": "2026-12-09T19:00:00+00:00"
     },
-    "espn-401882778": {
-      "competition": "SP1",
-      "publishedHome": "Sevilla",
-      "publishedAway": "Malaga",
-      "kickoffUtc": "2026-12-07T20:00:00+00:00"
+    "espn-401899505": {
+      "competition": "I2",
+      "publishedHome": "Catanzaro",
+      "publishedAway": "Virtus Entella",
+      "kickoffUtc": "2026-12-09T19:00:00+00:00"
     },
-    "espn-401883098": {
+    "espn-401899504": {
+      "competition": "I2",
+      "publishedHome": "Empoli",
+      "publishedAway": "Sudtirol",
+      "kickoffUtc": "2026-12-09T19:00:00+00:00"
+    },
+    "espn-401899501": {
+      "competition": "I2",
+      "publishedHome": "Palermo",
+      "publishedAway": "Cremonese",
+      "kickoffUtc": "2026-12-09T19:00:00+00:00"
+    },
+    "espn-401883122": {
       "competition": "SP2",
-      "publishedHome": "Cordoba",
-      "publishedAway": "Las Palmas",
-      "kickoffUtc": "2026-12-07T17:30:00+00:00"
+      "publishedHome": "Andorra",
+      "publishedAway": "Mallorca",
+      "kickoffUtc": "2026-12-09T20:00:00+00:00"
+    },
+    "espn-401883120": {
+      "competition": "SP2",
+      "publishedHome": "Castellon",
+      "publishedAway": "Eibar",
+      "kickoffUtc": "2026-12-09T20:00:00+00:00"
+    },
+    "espn-401883142": {
+      "competition": "SP2",
+      "publishedHome": "Granada",
+      "publishedAway": "Tenerife",
+      "kickoffUtc": "2026-12-09T20:00:00+00:00"
     }
   },
   "note": "Internacional: odds recolhidas periodicamente pelo publisher, não ao vivo. Não inclui Betano Portugal e nunca confirma o boletim."
