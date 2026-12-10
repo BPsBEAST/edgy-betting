@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T07:43:21.819728+00:00",
+  "generatedAt": "2026-12-10T01:32:40.607810+00:00",
   "sources": {
     "weather": "Open-Meteo (requires verified venue city)",
     "lineups": "API-Football optional",
@@ -12,169 +12,15 @@
   },
   "hasApiFootballKey": true,
   "apiCalls": 0,
-  "matchedGames": 20,
+  "matchedGames": 14,
   "contexts": {
-    "espn-401899503": {
-      "weather": {
-        "city": "Verona",
-        "countryCode": "IT",
-        "temperatureC": 3.8,
-        "precipitationMm": 0.0,
-        "gustKmh": 5.0,
-        "alert": false,
-        "risk": null,
-        "forecastHourUtc": "2026-12-09T18:00Z",
-        "provider": "Open-Meteo",
-        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
-      }
-    },
-    "espn-401899509": {
-      "weather": {
-        "city": "Arezzo",
-        "countryCode": "IT",
-        "temperatureC": 4.7,
-        "precipitationMm": 0.0,
-        "gustKmh": 7.6,
-        "alert": false,
-        "risk": null,
-        "forecastHourUtc": "2026-12-09T19:00Z",
-        "provider": "Open-Meteo",
-        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
-      }
-    },
-    "espn-401899505": {
-      "weather": {
-        "city": "Catanzaro",
-        "countryCode": "IT",
-        "temperatureC": 11.1,
-        "precipitationMm": 0.0,
-        "gustKmh": 18.4,
-        "alert": false,
-        "risk": null,
-        "forecastHourUtc": "2026-12-09T19:00Z",
-        "provider": "Open-Meteo",
-        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
-      }
-    },
-    "espn-401899504": {
-      "weather": {
-        "city": "Empoli",
-        "countryCode": "IT",
-        "temperatureC": 5.0,
-        "precipitationMm": 0.0,
-        "gustKmh": 7.6,
-        "alert": false,
-        "risk": null,
-        "forecastHourUtc": "2026-12-09T19:00Z",
-        "provider": "Open-Meteo",
-        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
-      }
-    },
-    "espn-401899501": {
-      "weather": {
-        "city": "Palermo",
-        "countryCode": "IT",
-        "temperatureC": 12.2,
-        "precipitationMm": 0.0,
-        "gustKmh": 11.2,
-        "alert": false,
-        "risk": null,
-        "forecastHourUtc": "2026-12-09T19:00Z",
-        "provider": "Open-Meteo",
-        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
-      }
-    },
-    "espn-401882849": {
-      "weather": {
-        "city": "Madrid",
-        "countryCode": "ES",
-        "temperatureC": 5.8,
-        "precipitationMm": 0.0,
-        "gustKmh": 2.9,
-        "alert": false,
-        "risk": null,
-        "forecastHourUtc": "2026-12-09T19:00Z",
-        "provider": "Open-Meteo",
-        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
-      }
-    },
-    "espn-401880104": {
-      "weather": {
-        "city": "Derby",
-        "countryCode": "GB",
-        "temperatureC": 11.1,
-        "precipitationMm": 0.0,
-        "gustKmh": 42.5,
-        "alert": false,
-        "risk": null,
-        "forecastHourUtc": "2026-12-09T19:00Z",
-        "provider": "Open-Meteo",
-        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
-      }
-    },
-    "espn-401880103": {
-      "weather": {
-        "city": "Lincoln",
-        "countryCode": "GB",
-        "temperatureC": 11.5,
-        "precipitationMm": 0.0,
-        "gustKmh": 23.0,
-        "alert": false,
-        "risk": null,
-        "forecastHourUtc": "2026-12-09T19:00Z",
-        "provider": "Open-Meteo",
-        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
-      }
-    },
-    "espn-401880102": {
-      "weather": {
-        "city": "Preston",
-        "countryCode": "GB",
-        "temperatureC": 10.6,
-        "precipitationMm": 0.1,
-        "gustKmh": 32.4,
-        "alert": false,
-        "risk": null,
-        "forecastHourUtc": "2026-12-09T19:00Z",
-        "provider": "Open-Meteo",
-        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
-      }
-    },
-    "espn-401880101": {
-      "weather": {
-        "city": "Southampton",
-        "countryCode": "GB",
-        "temperatureC": 11.5,
-        "precipitationMm": 0.0,
-        "gustKmh": 29.9,
-        "alert": false,
-        "risk": null,
-        "forecastHourUtc": "2026-12-09T20:00Z",
-        "provider": "Open-Meteo",
-        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
-      }
-    },
-    "espn-401883142": {
-      "weather": {
-        "city": "Granada",
-        "countryCode": "ES",
-        "temperatureC": 7.6,
-        "precipitationMm": 0.0,
-        "gustKmh": 13.3,
-        "alert": false,
-        "risk": null,
-        "forecastHourUtc": "2026-12-09T20:00Z",
-        "provider": "Open-Meteo",
-        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
-      }
-    },
     "espn-401885024": {
       "weather": {
         "city": "Magdeburg",
         "countryCode": "DE",
-        "temperatureC": 4.6,
+        "temperatureC": 4.2,
         "precipitationMm": 0.0,
-        "gustKmh": 43.2,
+        "gustKmh": 40.7,
         "alert": false,
         "risk": null,
         "forecastHourUtc": "2026-12-11T17:00Z",
@@ -186,9 +32,9 @@
       "weather": {
         "city": "Bielefeld",
         "countryCode": "DE",
-        "temperatureC": 4.8,
-        "precipitationMm": 0.2,
-        "gustKmh": 49.7,
+        "temperatureC": 4.6,
+        "precipitationMm": 0.3,
+        "gustKmh": 36.4,
         "alert": false,
         "risk": null,
         "forecastHourUtc": "2026-12-11T17:00Z",
@@ -200,9 +46,9 @@
       "weather": {
         "city": "Nancy",
         "countryCode": "FR",
-        "temperatureC": 3.7,
+        "temperatureC": 3.4,
         "precipitationMm": 0.0,
-        "gustKmh": 13.3,
+        "gustKmh": 17.6,
         "alert": false,
         "risk": null,
         "forecastHourUtc": "2026-12-11T19:00Z",
@@ -210,13 +56,139 @@
         "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
       }
     },
-    "espn-401880094": {
+    "espn-401876673": {
       "weather": {
-        "city": "Preston",
-        "countryCode": "GB",
-        "temperatureC": 3.2,
+        "city": "Boulogne",
+        "countryCode": "FR",
+        "temperatureC": 7.0,
         "precipitationMm": 0.0,
-        "gustKmh": 19.8,
+        "gustKmh": 13.7,
+        "alert": false,
+        "risk": null,
+        "forecastHourUtc": "2026-12-11T19:00Z",
+        "provider": "Open-Meteo",
+        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
+      }
+    },
+    "espn-401876672": {
+      "weather": {
+        "city": "Guingamp",
+        "countryCode": "FR",
+        "temperatureC": 10.1,
+        "precipitationMm": 0.2,
+        "gustKmh": 11.9,
+        "alert": false,
+        "risk": null,
+        "forecastHourUtc": "2026-12-11T19:00Z",
+        "provider": "Open-Meteo",
+        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
+      }
+    },
+    "espn-401876668": {
+      "weather": {
+        "city": "Nantes",
+        "countryCode": "FR",
+        "temperatureC": 9.8,
+        "precipitationMm": 0.0,
+        "gustKmh": 19.1,
+        "alert": false,
+        "risk": null,
+        "forecastHourUtc": "2026-12-11T19:00Z",
+        "provider": "Open-Meteo",
+        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
+      }
+    },
+    "espn-401876671": {
+      "weather": {
+        "city": "Laval",
+        "countryCode": "FR",
+        "temperatureC": 8.9,
+        "precipitationMm": 0.0,
+        "gustKmh": 16.2,
+        "alert": false,
+        "risk": null,
+        "forecastHourUtc": "2026-12-11T19:00Z",
+        "provider": "Open-Meteo",
+        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
+      }
+    },
+    "espn-401883094": {
+      "weather": {
+        "city": "Almería",
+        "countryCode": "ES",
+        "temperatureC": 12.7,
+        "precipitationMm": 0.0,
+        "gustKmh": 14.0,
+        "alert": false,
+        "risk": null,
+        "forecastHourUtc": "2026-12-11T19:00Z",
+        "provider": "Open-Meteo",
+        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
+      }
+    },
+    "espn-401874775": {
+      "weather": {
+        "city": "Udine",
+        "countryCode": "IT",
+        "temperatureC": 3.8,
+        "precipitationMm": 0.0,
+        "gustKmh": 10.1,
+        "alert": false,
+        "risk": null,
+        "forecastHourUtc": "2026-12-11T19:00Z",
+        "provider": "Open-Meteo",
+        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
+      }
+    },
+    "espn-401876375": {
+      "weather": {
+        "city": "Auxerre",
+        "countryCode": "FR",
+        "temperatureC": 7.3,
+        "precipitationMm": 0.0,
+        "gustKmh": 12.2,
+        "alert": false,
+        "risk": null,
+        "forecastHourUtc": "2026-12-11T19:00Z",
+        "provider": "Open-Meteo",
+        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
+      }
+    },
+    "espn-401880099": {
+      "weather": {
+        "city": "Bolton",
+        "countryCode": "GB",
+        "temperatureC": 1.1,
+        "precipitationMm": 0.0,
+        "gustKmh": 5.0,
+        "alert": false,
+        "risk": null,
+        "forecastHourUtc": "2026-12-11T20:00Z",
+        "provider": "Open-Meteo",
+        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
+      }
+    },
+    "espn-401885375": {
+      "weather": {
+        "city": "Viseu",
+        "countryCode": "PT",
+        "temperatureC": 7.3,
+        "precipitationMm": 0.0,
+        "gustKmh": 20.2,
+        "alert": false,
+        "risk": null,
+        "forecastHourUtc": "2026-12-11T20:00Z",
+        "provider": "Open-Meteo",
+        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
+      }
+    },
+    "espn-401885029": {
+      "weather": {
+        "city": "Berlin",
+        "countryCode": "DE",
+        "temperatureC": 0.2,
+        "precipitationMm": 0.5,
+        "gustKmh": 25.2,
         "alert": false,
         "risk": null,
         "forecastHourUtc": "2026-12-12T12:00Z",
@@ -224,72 +196,16 @@
         "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
       }
     },
-    "espn-401882776": {
+    "espn-401885026": {
       "weather": {
-        "city": "Madrid",
-        "countryCode": "ES",
-        "temperatureC": 10.0,
+        "city": "Kiel",
+        "countryCode": "DE",
+        "temperatureC": 1.9,
         "precipitationMm": 0.0,
-        "gustKmh": 12.2,
+        "gustKmh": 8.6,
         "alert": false,
         "risk": null,
-        "forecastHourUtc": "2026-12-13T13:00Z",
-        "provider": "Open-Meteo",
-        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
-      }
-    },
-    "espn-401880096": {
-      "weather": {
-        "city": "Lincoln",
-        "countryCode": "GB",
-        "temperatureC": 5.5,
-        "precipitationMm": 0.0,
-        "gustKmh": 14.4,
-        "alert": false,
-        "risk": null,
-        "forecastHourUtc": "2026-12-13T14:00Z",
-        "provider": "Open-Meteo",
-        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
-      }
-    },
-    "espn-401883090": {
-      "weather": {
-        "city": "Granada",
-        "countryCode": "ES",
-        "temperatureC": 16.1,
-        "precipitationMm": 0.0,
-        "gustKmh": 11.5,
-        "alert": false,
-        "risk": null,
-        "forecastHourUtc": "2026-12-13T15:00Z",
-        "provider": "Open-Meteo",
-        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
-      }
-    },
-    "espn-401882769": {
-      "weather": {
-        "city": "Madrid",
-        "countryCode": "ES",
-        "temperatureC": 6.6,
-        "precipitationMm": 0.0,
-        "gustKmh": 1.4,
-        "alert": false,
-        "risk": null,
-        "forecastHourUtc": "2026-12-13T20:00Z",
-        "provider": "Open-Meteo",
-        "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
-      }
-    },
-    "espn-401938067": {
-      "weather": {
-        "city": "Madrid",
-        "countryCode": "ES",
-        "temperatureC": 5.7,
-        "precipitationMm": 0.0,
-        "gustKmh": 14.4,
-        "alert": false,
-        "risk": null,
-        "forecastHourUtc": "2026-12-16T20:00Z",
+        "forecastHourUtc": "2026-12-12T12:00Z",
         "provider": "Open-Meteo",
         "scope": "Aproximação por cidade; não representa condições verificadas no estádio."
       }
