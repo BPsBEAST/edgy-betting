@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-10T20:56:24.465002+00:00",
+  "generatedAt": "2026-12-12T08:48:42.931271+00:00",
   "provider": "ESPN site API pública, integração não oficial",
   "calls": 12,
   "matchedGames": 8,
   "withLineups": 0,
   "withInjuries": 0,
   "contexts": {
-    "espn-401885024": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885024"
+    "espn-401885029": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885029"
     },
-    "espn-401885025": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885025"
+    "espn-401885026": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885026"
     },
-    "espn-401876669": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401876669"
+    "espn-401885023": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401885023"
     },
-    "espn-401876673": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401876673"
+    "espn-401880094": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401880094"
     },
-    "espn-401876672": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401876672"
+    "espn-401880093": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401880093"
     },
-    "espn-401876668": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401876668"
+    "espn-401880091": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401880091"
     },
-    "espn-401876671": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401876671"
+    "espn-401882771": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401882771"
     },
-    "espn-401883094": {
-      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401883094"
+    "espn-401883089": {
+      "matchPage": "https://www.espn.com/soccer/match/_/gameId/401883089"
     }
   },
   "note": "Só se confirma XI ao encontrar 11 titulares identificados para cada equipa no resumo, nas 2h antes do jogo. Sem registo não significa que não existam ausências."
